@@ -6,7 +6,9 @@
 Temporary download (not versioned yet): https://drive.google.com/open?id=0B_Cqa6A1OUxdYURsQVNVNTN4cDQ
 
 ## Changelog
-TBA
+- **v0.1.0 - 02/04/17**
+   - Initial release 
+
 
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
@@ -17,11 +19,10 @@ TCC runs minimized in system tray. Right click icon to enable click-through or t
 ## Known issues
 * [Ninja] Attunement's cooldown is not displayed sometimes.
 * [Boss]  Boss' HP bar location is not saved when TCC is closed.
-* [Mystic/Priest] MP bar doesen't work as intended.
-* [Warrior] Warrior's edge circle is glitchy (won't be fixed as it will be replaced by ingame circle soon)
+* [Warrior] Warrior's edge circle may be glitchy (won't be fixed as it will be replaced by ingame circle soon)
 
 ## Planned features
-* Player's buffs/debuffs bar
+* Player's buffs/debuffs bar [**added in v0.1.0**]
 * Party/raid UI
 * Class-based UI elements
 * Settings window
