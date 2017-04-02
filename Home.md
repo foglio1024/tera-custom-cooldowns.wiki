@@ -3,7 +3,7 @@
 * Winpcap -> https://www.winpcap.org/ (check ShinraMeter prerequisites if not using Winpcap [here](https://github.com/neowutran/ShinraMeter/wiki#prerequisite))
 
 ## Download
-https://github.com/Foglio1024/Tera-custom-cooldowns/releases/download/v0.1.0/TCC-v0.1.0.zip
+https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## Changelog
 - **v0.1.0 - 02/04/17**
