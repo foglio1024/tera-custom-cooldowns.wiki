@@ -3,7 +3,7 @@
 * Winpcap -> https://www.winpcap.org/ (check ShinraMeter prerequisites if not using Winpcap [here](https://github.com/neowutran/ShinraMeter/wiki#prerequisite))
 
 ## Download
-Temporary download (not versioned yet): https://drive.google.com/open?id=0B_Cqa6A1OUxdYURsQVNVNTN4cDQ
+https://drive.google.com/drive/folders/0B_Cqa6A1OUxddXVwck51QlFVbTQ?usp=sharing
 
 ## Changelog
 - **v0.1.0 - 02/04/17**
