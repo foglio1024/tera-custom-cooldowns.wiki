@@ -9,6 +9,12 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 - **v0.1.0 - 02/04/17**
    - Initial release 
 
+- **v0.1.1 - 13/04/17**
+   - Fixed app crashing when setting click thru
+   - Removed edge circle
+   - Added Valkyrie data
+   - Added Hide option for each element (right click on element > Hide); elements can be enabled again from tray icon
+   - Fixed some elements positions not being saved; positions and hidden status are saved in settings.csv
 
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
