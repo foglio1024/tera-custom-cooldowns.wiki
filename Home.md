@@ -27,9 +27,7 @@ Just open the application before starting tera (just like DPS meter).
 TCC runs minimized in system tray. Right click icon to enable click-through or to close the app.
 
 ## Known issues
-* [Ninja] Attunement's cooldown is not displayed sometimes.
-* [Boss]  Boss' HP bar location is not saved when TCC is closed.
-* [Warrior] Warrior's edge circle may be glitchy (won't be fixed as it will be replaced by ingame circle soon)
+* UI performance and lag issues.
 
 ## Planned features
 * Player's buffs/debuffs bar [**added in v0.1.0**]
