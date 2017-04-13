@@ -28,6 +28,7 @@ TCC runs minimized in system tray. Right click icon to enable click-through or t
 
 ## Known issues
 * UI performance and lag issues.
+* When a boss has too many buffs/debuffs, some of them are showed on a second row, but they are clipped.
 
 ## Planned features
 * Player's buffs/debuffs bar [**added in v0.1.0**]
