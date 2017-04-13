@@ -16,6 +16,10 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
    - Added Hide option for each element (right click on element > Hide); elements can be enabled again from tray icon
    - Fixed some elements positions not being saved; positions and hidden status are saved in settings.csv
 
+- **v0.1.2 - 13/04/17**
+   - Fixed app crashing when playing warrior
+   - Fixed boss bar not being showed again when unhiding it
+   - Fixed click-thru setting not being applied at startup
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
 **Note:** UI will not be showed if Tera is in Fullscreen mode, so run Tera in ***Windowed*** or ***Windowed Fullscreen*** modes to be able to see it.
