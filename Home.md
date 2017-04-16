@@ -6,8 +6,17 @@
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## Changelog
-- **v0.1.0 - 02/04/17**
-   - Initial release 
+- **v0.1.3 - 16/04/17
+   - Removed stamina circle (probably fixing crash when switching characters and improving performance)
+   - Moved stamina to character window under HP/MP bars
+   - Fixed elements being hidden as default
+   - Added default positions for elements when settings file is not found or corrupted
+   - Made database smaller for faster upload and application startup
+
+- **v0.1.2 - 13/04/17**
+   - Fixed app crashing when playing warrior
+   - Fixed boss bar not being showed again when unhiding it
+   - Fixed click-thru setting not being applied at startup
 
 - **v0.1.1 - 13/04/17**
    - Fixed app crashing when setting click thru
@@ -16,10 +25,9 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
    - Added Hide option for each element (right click on element > Hide); elements can be enabled again from tray icon
    - Fixed some elements positions not being saved; positions and hidden status are saved in settings.csv
 
-- **v0.1.2 - 13/04/17**
-   - Fixed app crashing when playing warrior
-   - Fixed boss bar not being showed again when unhiding it
-   - Fixed click-thru setting not being applied at startup
+- **v0.1.0 - 02/04/17**
+   - Initial release 
+
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
 **Note:** UI will not be showed if Tera is in Fullscreen mode, so run Tera in ***Windowed*** or ***Windowed Fullscreen*** modes to be able to see it.
