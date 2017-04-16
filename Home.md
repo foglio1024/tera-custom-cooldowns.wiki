@@ -6,7 +6,7 @@
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## Changelog
-- **v0.1.3 - 16/04/17
+- **v0.1.3 - 16/04/17**
    - Removed stamina circle (probably fixing crash when switching characters and improving performance)
    - Moved stamina to character window under HP/MP bars
    - Fixed elements being hidden as default
