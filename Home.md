@@ -9,6 +9,7 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 - **v0.1.4 - 18/04/17**
    - [Issue#11](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/11) Added tray icon menu button to force windows visibility (should be used to fix windows randomly disappearing or going behind TERA window)
    - [Issue#12](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/12) [Issue#10](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/10) Reworked user list parser (should now avoid crash for non-english versions) 
+   - Added error dumping to file. If TCC crashes, last error is saved in error.txt. Please attach it if you open an issue to report any crash.
 
 - **v0.1.3 - 16/04/17**
    - Removed stamina circle (probably fixing crash when switching characters and improving performance)
