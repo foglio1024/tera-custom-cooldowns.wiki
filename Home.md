@@ -6,6 +6,9 @@
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## Changelog
+- **v0.1.6 - 19/04/17**
+   - Fix for [Issue#14](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/14)
+
 - **v0.1.5 - 19/04/17**
    - Removed "Force visibility" button. Visibility is now forced at each refresh with a new method (thanks to GI0 for this). It should now finally fix [Issue#11](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/11).
 - **v0.1.4 - 18/04/17**
