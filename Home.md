@@ -6,6 +6,8 @@
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## Changelog
+- **v0.2.2 - 23/04/17**
+   - Added tooltips for buffs. 
 - **v0.2.1 - 23/04/17**
    - Various layout changes and fixes (including [Issue#19](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/19))
    - Changed stamina bar color for some classes
