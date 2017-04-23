@@ -6,6 +6,9 @@
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## Changelog
+- **v0.2.1 - 23/04/17**
+   - Various layout changes and fixes (including [Issue#19](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/19))
+   - Changed stamina bar color for some classes
 - **v0.2.0 - 21/04/17**
    - Images separated from main application. User will be asked to download them in case a new database version is released. (see [Issue#15](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/15))
    - Database now includes only icons actually referenced by current skills and abnormalities (can be found [here](https://github.com/Foglio1024/tera-used-icons)).
