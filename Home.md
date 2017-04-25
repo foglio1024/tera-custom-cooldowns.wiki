@@ -6,6 +6,11 @@
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## Changelog
+- **v0.2.3 - 24/04/17**
+   - Added HH phase 1 specific boss gauges [window](http://imgur.com/9JCM1Tl). Boss' buffs are shown [below](http://imgur.com/dm1vNKY) and refer to the selected boss. Current boss is automatically selected when moving around the area: [example](https://youtu.be/ZUjI1nc9yx4) **(not fully tested)**.
+   - Added [purple HP bar](http://imgur.com/kJc1gnB) when receiving debuffs.
+   - TCC is now hidden during loading screens.
+   - Various fixes.
 - **v0.2.2 - 23/04/17**
    - Added tooltips for buffs. 
 - **v0.2.1 - 23/04/17**
