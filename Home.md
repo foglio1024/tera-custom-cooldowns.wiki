@@ -6,6 +6,10 @@
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## Changelog
+- **v0.2.5 - 26/04/17**
+   - Added autoupdater. It will check for updates and ask the user to download and update to new version.
+   - Fixed ninja's Burning Heart cooldown.
+   - Other fixes.
 - **v0.2.4 - 25/04/17**
    - Fixed [Issue#20](https://github.com/Foglio1024/Tera-custom-cooldowns/issues/20)
 - **v0.2.3 - 25/04/17**
