@@ -34,5 +34,7 @@ The default warrior-skills.xml produces the following skills setup:
 All the `row="0"` or missing skills will appear to the right of Backstab.
 
 
+***
+
 Currently supported classes:
 - Warrior
