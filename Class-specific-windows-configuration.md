@@ -12,7 +12,7 @@ This file will look like this:
 </Skills>
 ```
 
-A list of all skills IDs can be found on [Moongourd](moongourd.com/info).
+A list of all skills IDs can be found on [Moongourd](www.moongourd.com/info).
 
 The `row` attribute is used to choose where the skill will appear:
 - `row="1"`: the skill will be placed in the main black bar and it will be always visible;
