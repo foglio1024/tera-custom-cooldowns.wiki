@@ -1,6 +1,5 @@
 ## Requirements
-* .NET Framework -> https://www.microsoft.com/net/download
-* Winpcap -> https://www.winpcap.org/ (check ShinraMeter prerequisites if not using Winpcap [here](https://github.com/neowutran/ShinraMeter/wiki#prerequisite))
+Same requirements as [ShinraMeter](https://github.com/neowutran/ShinraMeter/wiki#prerequisite).
 
 ## Download & changelogs
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
