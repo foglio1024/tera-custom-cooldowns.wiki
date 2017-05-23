@@ -16,3 +16,6 @@ TCC runs minimized in system tray. Right click icon to close the app; double cli
 ## Planned features
 * Party/raid UI
 * Class-based UI elements
+
+## 한국어
+[이 사이트의 번역본을 보시려면 여기를 클릭하세요](https://docs.google.com/document/d/1gigVVu7MqTQWiyRTPMnziLRNJX3jRpPyqEOaNLjbc58/edit?usp=sharing)
