@@ -38,3 +38,5 @@ All the `row="0"` or missing skills will appear to the right of Backstab.
 
 Currently supported classes:
 - Warrior
+- Valkyrie
+- Archer
