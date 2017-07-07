@@ -37,10 +37,10 @@ Currently advertised LFG messages will be shown on a bar on top of the chat tabs
 
 ## Known issues
 - LFG Group Info window title doesen't update when selecting different LFGs
-- Some linked items don't show tooltips
+- Some linked items don't show tooltips (may be fixed later, not sure)
 - Going back to character selection screen and reconnecting may crash tera-proxy
 - Large messages may temporary leave empty space in chat, until new messages fill it
-- Point of interest don't show anything if clicked
+- Point of interest don't show anything if clicked, yet
 - Chat may not automatically scroll to bottom after switching tabs
 - Chat colors and tabs can't be configured (colors may become configurable via ingame chat later on)
 - Text doesen't wrap correctly in some cases (for example, items with long names are not split, but the whole item name is put on the second row)
@@ -51,9 +51,10 @@ Currently advertised LFG messages will be shown on a bar on top of the chat tabs
 - (not really an issue) LFG bar shows only actually advertised lfgs (any lfg which is not being advertised will not be displayed)
 - (not really an issue and can't be done otherwise anyway) High cpu usage when scrolling the chat
 
-## Limitations if tera-proxy is not available (pretty much every form of chat interaction)
+## Limitations if tera-proxy is not available
 - Player tooltips will not be displayed when clicking a player's name in chat
 - Default ingame player tooltips will be displayed when clicking on a player's name in LFG/friendlist windows
-- Clicking LFGs will not display its LFG details window
+- Clicking TCC's LFGs will not display its LFG details window
 - Clicking on linked items in chat won't do anything
+- Clicking on linked locations in chat won't do anything (not available yet)
 - Interaction with broker offer messages won't be possible
