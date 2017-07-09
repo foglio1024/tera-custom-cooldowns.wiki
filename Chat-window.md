@@ -24,6 +24,8 @@ An MMORPG chat is one of the most important ways to interact with the game and o
 
 ## Details
 ### Mentions
+![mentions](http://i.imgur.com/52oENce.png)
+
 When one of your characters' name is written in chat, that message's header is highlighted. TCC will check if the message contains any of the names of the character on the current account.
 
 ### Custom player tooltip
@@ -36,6 +38,8 @@ Linked locations will display <Region - Area> instead of <Point of interest.>. B
 Global messages containing WTB/WTS/WTT keywords will be moved to a custom channel labeled as "Global" but having Trade chat color.
 
 ### Enchant channel
+![enchant](http://i.imgur.com/q4OM1qw.png)
+
 System messages of +12 and +15 enchants will be moved to respective custom channels, displaying only the player name and the enchanted item.
 
 ### Spam filter
