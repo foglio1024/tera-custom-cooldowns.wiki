@@ -32,7 +32,7 @@ When one of your characters' name is written in chat, that message's header is h
 A custom tooltip with interaction options will be displayed when clicking a player's name in chat. This tooltip will be also displayed when right-clicking entries in ingame LFG window or players in your friend list. The tooltip will display target's info and some buttons for interaction (party invite, guild invite, inspect, whisper, (un)block, (un)friend).
 
 ### Point of interest
-Linked locations will display <Region - Area> instead of <Point of interest.>. Beta version will not display anything when clicking on them, since maps will be added later on.
+Linked locations will display <Region - Area> instead of \<Point of interest.\>. Beta version will not display anything when clicking on them, since maps will be added later on.
 
 ### Trade messages redirection
 Global messages containing WTB/WTS/WTT keywords will be moved to a custom channel labeled as "Global" but having Trade chat color.
