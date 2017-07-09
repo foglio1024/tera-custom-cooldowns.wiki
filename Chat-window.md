@@ -29,12 +29,18 @@ An MMORPG chat is one of the most important ways to interact with the game and o
 When one of your characters' name is written in chat, that message's header is highlighted. TCC will check if the message contains any of the names of the character on the current account.
 
 ### Custom player tooltip
+![tooltip](http://i.imgur.com/ZTZzDxF.png)
+
 A custom tooltip with interaction options will be displayed when clicking a player's name in chat. This tooltip will be also displayed when right-clicking entries in ingame LFG window or players in your friend list. The tooltip will display target's info and some buttons for interaction (party invite, guild invite, inspect, whisper, (un)block, (un)friend).
 
 ### Point of interest
+![poi](http://i.imgur.com/8AzHxdJ.png)
+
 Linked locations will display <Region - Area> instead of \<Point of interest.\>. Beta version will not display anything when clicking on them, since maps will be added later on.
 
 ### Trade messages redirection
+![trade](http://i.imgur.com/PTLVKgZ.png)
+
 Global messages containing WTB/WTS/WTT keywords will be moved to a custom channel labeled as "Global" but having Trade chat color.
 
 ### Enchant channel
@@ -43,9 +49,15 @@ Global messages containing WTB/WTS/WTT keywords will be moved to a custom channe
 System messages of +12 and +15 enchants will be moved to respective custom channels, displaying only the player name and the enchanted item.
 
 ### Spam filter
+![spam](http://i.imgur.com/VmFUn1i.png)
+
 Before adding new messages to the chat, TCC will check if a message with the same text from the same author is already present in the last few (configurable amount) messages and the message will be discarded if the check is positive.
 
 ### Custom LFG bar
+![lfg](http://i.imgur.com/WoRhKLn.png)
+
+![lfg_info](http://i.imgur.com/OlbG0MP.png)
+
 Currently advertised LFG messages will be shown on a bar on top of the chat tabs. Labels display the first word of the lfg message if it's short enough, else "LFG" is displayed. Hovering an LFG will show a tooltip containing the owner name and the full lfg message. Clicking an LFG will show the ingame Group Info window (as stated in the Issues below, the message in this window will not be updated). LFGs which have not been advertised for more than 3 minutes will be automatically removed. Everytime an LFG is publicized, its background will slightly flash.
 
 
@@ -72,3 +84,9 @@ Currently advertised LFG messages will be shown on a bar on top of the chat tabs
 - Clicking on linked items in chat won't do anything
 - Clicking on linked locations in chat won't do anything (not available yet)
 - Interaction with broker offer messages won't be possible
+
+***
+
+***
+
+***
