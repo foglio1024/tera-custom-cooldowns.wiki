@@ -1,5 +1,5 @@
 ## Proxy
-### **Disclaimer:** some Tera publishers are against the use of softwares like tera-proxy (and even Shinra or TCC), so if your publisher decides to ban everyone who uses proxy and other software, I won't be responsible for any account ban, new elin-locked classes or Argon invasions.
+### **Disclaimer:** some Tera publishers are against the use of software like tera-proxy (and even Shinra or TCC), so if your publisher decides to ban everyone who uses proxy and other software, I won't be responsible for any account ban, new elin-locked classes or Argon invasions.
 
 An MMORPG chat is one of the most important ways to interact with the game and other players, therefore also TCC chat requires a way to send inputs to the game, such as requesting a tooltip for a clicked item or details for a LFG advertisement. TCC achieves this by using tera-proxy, which allows TCC to send data to Tera servers. More info about tera-proxy can be found [here](https://meishuu.github.io/tera-proxy/). The module which allows proxy-TCC communication can be found [here](https://github.com/Foglio1024/tcc-stub).
 
@@ -58,7 +58,7 @@ Before adding new messages to the chat, TCC will check if a message with the sam
 
 ![lfg_info](http://i.imgur.com/OlbG0MP.png)
 
-Currently advertised LFG messages will be shown on a bar on top of the chat tabs. Labels display the first word of the lfg message if it's short enough, else "LFG" is displayed. Hovering an LFG will show a tooltip containing the owner name and the full lfg message. Clicking an LFG will show the ingame Group Info window (as stated in the Issues below, the message in this window will not be updated). LFGs which have not been advertised for more than 3 minutes will be automatically removed. Everytime an LFG is publicized, its background will slightly flash.
+Currently advertised LFG messages will be shown on a bar on top of the chat tabs. Labels display the first word of the lfg message if it's short enough, else "LFG" is displayed. Hovering an LFG will show a tooltip containing the owner name and the full lfg message. Clicking an LFG will show the in-game Group Info window (as stated in the Issues below, the message in this window will not be updated). LFGs which have not been advertised for more than 3 minutes will be automatically removed. Every time an LFG is publicized, its background will slightly flash.
 
 
 ## Known issues
@@ -68,25 +68,19 @@ Currently advertised LFG messages will be shown on a bar on top of the chat tabs
 - Large messages may temporary leave empty space in chat, until new messages fill it
 - Point of interest don't show anything if clicked, yet
 - Chat may not automatically scroll to bottom after switching tabs
-- Chat colors and tabs can't be configured (colors may become configurable via ingame chat later on)
-- Text doesen't wrap correctly in some cases (for example, items with long names are not split, but the whole item name is put on the second row)
+- Chat colors and tabs can't be configured (colors may become configurable via in-game chat later on)
+- Text doesn't wrap correctly in some cases (for example, items with long names are not split, but the whole item name is put on the second row)
 - Some system messages may be missing or not formatted correctly
 - When inspecting via the "Inspect" button, the inspected person window must be closed before inspecting someone else
 - When whispering via "Whisper" button, chat must be open (like when pasting dps with ShinraMeter)
 - Linked quests don't show any info (and never will - cba to parse the huge quest database only to get a "You already completed this quest." message 90% of the times)
 - (not really an issue) LFG bar shows only actually advertised lfgs (any lfg which is not being advertised will not be displayed)
-- (not really an issue and can't be done otherwise anyway) High cpu usage when scrolling the chat
+- (not really an issue and can't be done otherwise anyway) High CPU usage when scrolling the chat
 
 ## Limitations if tera-proxy is not available
 - Player tooltips will not be displayed when clicking a player's name in chat
-- Default ingame player tooltips will be displayed when clicking on a player's name in LFG/friendlist windows
+- Default in-game player tooltips will be displayed when clicking on a player's name in LFG/friendlist windows
 - Clicking TCC's LFGs will not display its LFG details window
 - Clicking on linked items in chat won't do anything
 - Clicking on linked locations in chat won't do anything (not available yet)
 - Interaction with broker offer messages won't be possible
-
-***
-
-***
-
-***
