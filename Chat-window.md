@@ -60,7 +60,12 @@ Before adding new messages to the chat, TCC will check if a message with the sam
 
 Currently advertised LFG messages will be shown on a bar on top of the chat tabs. Labels display the first word of the lfg message if it's short enough, else "LFG" is displayed. Hovering an LFG will show a tooltip containing the owner name and the full lfg message. Clicking an LFG will show the in-game Group Info window (as stated in the Issues below, the message in this window will not be updated). LFGs which have not been advertised for more than 3 minutes will be automatically removed. Every time an LFG is publicized, its background will slightly flash.
 
+### Misc
+**Collapsed messages**
 
+![collapsed](http://i.imgur.com/x6f5owy.png)
+ 
+When a message extends on multiple rows, it will be collapsed when new messages are received. The tip of the message's header will be colored in gray and the full message will be shown by passing mouse over it.
 ## Known issues
 - LFG Group Info window title doesen't update when selecting different LFGs
 - Some linked items don't show tooltips (may be fixed later, not sure)
