@@ -36,7 +36,9 @@ A custom tooltip with interaction options will be displayed when clicking a play
 ### Point of interest
 ![poi](http://i.imgur.com/8AzHxdJ.png)
 
-Linked locations will display <Region - Area> instead of \<Point of interest.\>. Beta version will not display anything when clicking on them, since maps will be added later on.
+Linked locations will display <Region - Area> instead of \<Point of interest.\>. Hovering a location will display its map as shown [here](https://www.youtube.com/watch?v=-E2PUrQXG8M).
+
+**Note:** some locations (mostly instanced and open dungeons) may display incorrect marker position or cropped map.
 
 ### Trade messages redirection
 ![trade](http://i.imgur.com/PTLVKgZ.png)
