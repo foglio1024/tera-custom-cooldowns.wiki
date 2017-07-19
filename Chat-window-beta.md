@@ -102,19 +102,14 @@ When the chat is not visible, you can move mouse over it to make it reappear. Th
 
 ## Known issues
 - LFG Group Info window title doesen't update when selecting different LFGs
-- Some linked items don't show tooltips (may be fixed later, not sure) - **UPDATE:** fixed by using new Chat2.gpk
-- Going back to character selection screen and reconnecting may crash tera-proxy - **UPDATE:** probably fixed
 - Large messages may temporary leave empty space in chat, until new messages fill it - **UPDATE:** kinda fixed by using collapsed messages, but still buggy sometimes
-- Some maps may display incorrect position of points of interest or cropped map images (mostly in open or instanced dungeons)
 - Chat may not automatically scroll to bottom after switching tabs
 - Chat colors and tabs can't be configured (colors may become configurable via in-game chat later on)
 - Font size can't be configured
 - Chat window size can't be configured
-- Text doesn't wrap correctly in some cases (for example, items with long names are not split, but the whole item name is put on the second row) - **UPDATE:** fixed by splitting each item in separate words, this makes the background glow separatedly for each word when mouse-hovered, which is not really an issue but it may be fixed later
 - Some system messages may be missing or not formatted correctly (report these with screenshots if possible)
 - When inspecting via the "Inspect" button, the inspected person's window must be closed before inspecting someone else
 - When whispering via "Whisper" button, chat must be open (like when pasting dps with ShinraMeter)
-- Linked quests don't show any info (and never will - cba to parse the huge quest database only to get a "You already completed this quest." message 90% of the times) - **UPDATE:** fixed by using new Chat2.gpk
 - (not really an issue) LFG bar shows only actually advertised lfgs (any lfg which is not being advertised will not be displayed)
 - LFG bar can display duplicated lfgs
 - (not really an issue and can't be done otherwise anyway) High CPU usage when scrolling the chat
