@@ -3,6 +3,8 @@
 
 An MMORPG chat is one of the most important ways to interact with the game and other players, therefore also TCC chat requires a way to send inputs to the game, such as requesting a tooltip for a clicked item or details for a LFG advertisement. TCC achieves this by using tera-proxy, which allows TCC to send data to Tera servers. More info about tera-proxy can be found [here](https://meishuu.github.io/tera-proxy/). The module which allows proxy-TCC communication can be found [here](https://github.com/Foglio1024/tcc-stub). 
 
+## S1UI_Chat2.gpk
+
 Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file, which can be found [here](https://github.com/neowutran/S1UI_chat2/blob/master/S1UI_Chat2.gpk) (thanks to Neowutran and Gl0 for finding a way to make it work).
 
 **Note:** this version of the chat gpk doesen't show any message.
