@@ -4,6 +4,8 @@ Same requirements as [ShinraMeter](https://github.com/neowutran/ShinraMeter/wiki
 ## Download & changelogs
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
+[![Donate](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/foglio1024)
+
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
 **Note:** UI will not be showed if Tera is in Fullscreen mode, so run Tera in ***Windowed*** or ***Windowed Fullscreen*** modes to be able to see it.
