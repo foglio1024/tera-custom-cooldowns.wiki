@@ -6,10 +6,15 @@ The info window contains 3 sections: timeline, vanguard info, dungeons info. It 
 Vanguard info and dungeons info will be reset at the first TCC opening after daily server reset time and a chat message in the TCC channel will inform you about it.
 
 ## Timeline
-The new info window features a timeline showing daily events such as: special events, battlegrounds jackpot times, guild bams or custom events. Events are organized in event groups. Each event group has its own line and its events are placed on it. Different event groups are stacked on top of each other.
+The new info window features a timeline showing daily events such as: special events, battlegrounds jackpot times, guild bams or custom events. Events are organized in event groups. Each event group has its own line and its events are placed on it. Different event groups are stacked on top of each other:
+
+![events](http://i.imgur.com/cANL7eV.png)
 
 ### Time markers
+![markers](http://i.imgur.com/DEKWxxB.png)
+
 One or two time markers will scan the timeline as time passes. The white one will display local time, the yellow one will display server time. If the user is in the same timezone as the server, only the white one will be showed. 
+
 
 ### Events configuration
 Events displayed in the timeline can be configured by editing the `/resources/config/events/events-[region].xml` file and should be relative to server time.
@@ -39,7 +44,11 @@ More events can be defined using specific attributes:
 **Note 2:** this system may be subject to variations, since there will be way to receive live updates for events (for example to check if a guild bam did spawn or not). This means that the event file could require modifications in order to work properly. If that happens, I'll update this page and warn about it in the release notes.
 
 ## Vanguard Initiative info
-This section shows all the characters on the current account. The bigger blue circle around the class icon indicates the amount of weekly vanguard quests completed - the number of the same color shows the exact amount; the smaller light blue circle indicates the amount of daily quests completed - the number of the same color shows the exact amount. These informations will not be immediately available, but they will be built after logging in the characters and they will be refreshed and saved to the `characters.xml` file every time you open the vanguard window. The top left blue corner indicates the currently logged in character, while the red top right corner indicates the currently selected character.
+![vg](http://i.imgur.com/SjJV4kB.png)
+
+This section shows all the characters on the current account. The bigger blue circle around the class icon indicates the amount of weekly vanguard quests completed - the number on the right shows the exact amount; the smaller light blue circle indicates the amount of daily quests completed - the number on the left shows the exact amount. The orange bar indicates the current amount of credits and the number below it displays the exact amount. These informations will not be immediately available, but they will be built after logging in the characters and they will be refreshed and saved to the `characters.xml` file every time you open the vanguard window. The top left blue corner indicates the currently logged in character, while the red top right corner indicates the currently selected character.
 
 ## Dungeons info
-When a character is clicked on, its dungeon entries info will be showed in this section. The dungeons' order reflects the actual "stars" a dungeon has in the ingame IM window. Dungeon entries will not be automatically updated on login, but only when pressing P to show ingame profile window or when a dungeon is engaged. The displayed dungeons could be configured by editing the `data/dungeons-def.xml`, but at the moment this file will be overwritten at each TCC update (I will make it completely configurable later on and it will be moved to the config folder).
+![dungeons](http://i.imgur.com/9fe4CAE.png)
+
+When a character is clicked on, its dungeon entries info will be showed in this section. The dungeons' order reflects the actual "stars" a dungeon has in the ingame IM window. The number inside the colored bubble displays the amount of entries available (or the current cleared phase for Harrowhold). Dungeon entries will not be automatically updated on login, but only when pressing P to show ingame profile window or when a dungeon is engaged. Displayed dungeons could be configured by editing the `data/dungeons-def.xml`, but at the moment this file will be overwritten at each TCC update (I will make it completely configurable later on and it will be moved to the config folder).
