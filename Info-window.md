@@ -1,4 +1,3 @@
-# Info window
 The info window contains 3 sections: timeline, vanguard info, dungeons info. It can be accessed by the floating button on the left of the screen.
 
 **Note:** unlike the other TCC windows, the info window is set to acquire the current application focus when opened, so you'll need to close it or click on (tab to) Tera window to be able to bring Tera in focus again and send input to it.
