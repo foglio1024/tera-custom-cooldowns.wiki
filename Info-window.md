@@ -52,3 +52,35 @@ This section shows all the characters on the current account. The bigger blue ci
 ![dungeons](http://i.imgur.com/9fe4CAE.png)
 
 When a character is clicked on, its dungeon entries info will be showed in this section. The dungeons' order reflects the actual "stars" a dungeon has in the ingame IM window. The number inside the colored bubble displays the amount of entries available (or the current cleared phase for Harrowhold). Dungeon entries will not be automatically updated on login, but only when pressing P to show ingame profile window or when a dungeon is engaged. Displayed dungeons could be configured by editing the `data/dungeons-def.xml`, but at the moment this file will be overwritten at each TCC update (I will make it completely configurable later on and it will be moved to the config folder).
+
+## Remote guild bams update
+
+Starting with v0.8.3, TCC will automatically check if a guild bam has already spawned. A guild bam spawn time will be automatically uploaded when a TCC user receives the "[Rally] Quest is available for your guild. Bam will appear..." system message. TCC will contact the remote server when the user logs in during the possible spawn timeframe. If the bam already spawned, its event bar will be placed at the correct time (green event in the first line):
+
+![bam](http://i.imgur.com/bCjpwc4.png)
+
+For an event to be automatically updated, it must be placed in an event group named "gbam":
+```xml
+<EventGroup name="gbam">
+   ...
+</EventGroup>
+```
+
+The following is an example including guild bams and current caimans event in Tera EU:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Events>
+  <EventGroup name="gbam">
+    <Event name="Anansha" days="Tuesday,Friday" start="22" end="23" color="a8e8a7" />
+    <Event name="Frygaras" days="Wednesday,Sunday" start="19" end="23" color="a8e8a7" />
+    <Event name="Sabranak" days="Monday,Thursday" start="13" end="23" color="a8e8a7" />
+  </EventGroup>
+  <EventGroup name="Caimans">
+    <Event name="Big caiman spawn" days="Sunday,Saturday" start="14" duration="0" color="ffc43a" />
+    <Event name="Big caiman spawn" days="Sunday,Saturday" start="16" duration="0" color="ffc43a" />
+    <Event name="Big caiman spawn" days="*" start="18" duration="0" color="ffc43a" />
+    <Event name="Big caiman spawn" days="*" start="20" duration="0" color="ffc43a" />
+    <Event name="Big caiman spawn" days="*" start="22" duration="0" color="ffc43a" />
+  </EventGroup>
+</Events>
+```
