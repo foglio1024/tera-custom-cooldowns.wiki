@@ -12,10 +12,8 @@ Just open the application before starting tera (just like DPS meter).
 
 TCC runs minimized in system tray. Right click icon to close the app; double click to show settings window.
 
-## Install instructions for dummies
-**All the required file links for chat are in [Chat window wiki page](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window-beta)**
+## [Install instructions for dummies](https://foglio1024.github.io/Tera-custom-cooldowns/)
 
-![diagram](http://i.imgur.com/BxFLSIU.png)
 
 ## 한국어
 [이 사이트의 번역본을 보시려면 여기를 클릭하세요](https://docs.google.com/document/d/1gigVVu7MqTQWiyRTPMnziLRNJX3jRpPyqEOaNLjbc58/edit?usp=sharing)
