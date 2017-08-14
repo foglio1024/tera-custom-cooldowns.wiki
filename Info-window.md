@@ -85,6 +85,9 @@ The following is an example including guild bams and current caimans event in Te
 </Events>
 ```
 ## Guild bam notifications on Discord
+
+![wh](http://i.imgur.com/xScrgO6.png)
+
 Starting with TCC v0.8.7, you'll be able to configure a webhook to send guild bam notification to a Discord channel.
 
 Go to `TCC settings > Misc settings > Webhook` and insert your webhook link there (guide about how to setup a webhook and get the url [here](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)). Click on an empty spot in the Settings window to confirm the input. 
