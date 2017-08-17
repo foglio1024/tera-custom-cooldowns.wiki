@@ -59,9 +59,11 @@ Starting with v0.8.3, TCC will automatically check if a guild bam has already sp
 
 ![bam](http://i.imgur.com/bCjpwc4.png)
 
-For an event to be automatically updated, it must be placed in an event group named "gbam":
+~~For an event to be automatically updated, it must be placed in an event group named "gbam":~~
+
+Starting with v0.8.9 an event group must have the `remote="true"` attribute in order to receive updates from server:
 ```xml
-<EventGroup name="gbam">
+<EventGroup name="Any name" remote="true">
    ...
 </EventGroup>
 ```
@@ -70,7 +72,7 @@ The following is an example including guild bams and current caimans event in Te
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Events>
-  <EventGroup name="gbam">
+  <EventGroup name="Guild BAM" remote="true">
     <Event name="Anansha" days="Tuesday,Friday" start="22" end="23" color="a8e8a7" />
     <Event name="Frygaras" days="Wednesday,Sunday" start="19" end="23" color="a8e8a7" />
     <Event name="Sabranak" days="Monday,Thursday" start="13" end="23" color="a8e8a7" />
@@ -84,13 +86,23 @@ The following is an example including guild bams and current caimans event in Te
   </EventGroup>
 </Events>
 ```
+
+Starting with v0.8.9 you'll be able to include periods of time in the event groups definitions:
+```xml
+<EventGroup name="Battleground Jackpots" start="14/08/2017" end="27/08/2017">
+    <Event name="Corsair's Stronghold" days="Saturday,Sunday" start="14" duration="3" color="ffc89b"/>
+   ...
+</EventGroup>
+```
+
+The `start` and `end` attribute must include a date in the `DD/MM/YYYY` format and/or time in `HH:mm` (24h) format. Date and time can be written in any order as long as they are **separated by a space**.
 ## Guild bam notifications on Discord
 
 ![wh](http://i.imgur.com/xScrgO6.png)
 
 Starting with TCC v0.8.7, you'll be able to configure a webhook to send guild bam notification to a Discord channel.
 
-Go to `TCC settings > Misc settings > Webhook` and insert your webhook link there (guide about how to setup a webhook and get the url [here](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)). Click on an empty spot in the Settings window to confirm the input. 
+Go to `TCC settings > Misc settings > Webhook` and insert your webhook link there (guide about how to setup a webhook and get the url [here](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)). Click on an empty spot in the Settings window to confirm the input. Since v0.8.8 it's possible to edit the message and test it using the button in the settings window.
 
 **Note:** TCC doesen't read the target channel's messages, so if multiple users add the same webhook for guild bam notifications, the channel will receive multiple notifications from all those users.
 
