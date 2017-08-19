@@ -100,13 +100,73 @@ The chat window behaves in a slightly different way compared to the other ones. 
 **Note:** when the chat window is hidden, it will NOT be clickthru, so make sure to move your mouse away from it before switching out of the game's UI mode, or it will block your mouse clicks preventing you from using skills.
 When the chat is not visible, you can move mouse over it to make it reappear. The 15 seconds timer will restart once the mouse is moved out of it and it will not run as long as the mouse is still over of the window.
 
+## Custom chat tabs config - quick guide
+
+The popup opened by the cogwheel icon in chat window will now display the "Tabs" tab:
+
+![c][1]
+
+It will display all the current chat tabs. Click on "Add chat tab" to create a new tab:
+
+![c][2]
+
+Click on its name (next to the red X) to edit it:
+
+![c][3]
+
+If no channels/authors are added, the tab will display every message without any filter:
+
+![c][4]
+
+To add filters, you can open the dropdown menu next to the "Channels" label to select the channels you want to be displayed in that tab:
+
+![c][5]
+
+Once you selected it, press + to add it:
+
+![c][6]
+
+It will appear under the "Channels" section:
+
+![c][7]
+
+As you can see, the tab will now display only the message from the selected channel:
+
+![c][8]
+
+Note that the filtering is done live, so unlike ingame chat, new tabs will display existing messages if they match the filters (eg. a newly created guild tab will immediatly display guild messages received before the tab was created).
+
+You can also add author filters. An author filter only displays message from that user (system messages should be filtered using the "System" author filter. To add this filter, type the name in the text box and press + to add it:
+
+![c][9]
+
+As you can see, the name has been added to the "Authors" section and the chat now only displays messages from that user, in the specified channel:
+
+![c][10]
+
+### Deleting tabs and filters
+
+Press the red X next to the tab name to delete the tab. Or press on the black X in the colored ellipse to delete a single filter.
+
+**Note:** if TCC doesen't allow you to type in the text boxes, press on the chat window and select the text box again.
+
+**Note 2:** channels disabled via the "Globally enabled channels" tab will not be displayed after being re-enabled, as this way of disabling channels makes TCC discard unwanted messages.
+
+[1]: http://i.imgur.com/QDw7MYS.png
+[2]: http://i.imgur.com/pjvpyCt.png
+[3]: http://i.imgur.com/kyS1SYy.png
+[4]: http://i.imgur.com/mqv68Sz.png
+[5]: http://i.imgur.com/DEVqHM0.png
+[6]: http://i.imgur.com/E6baK19.png
+[7]: http://i.imgur.com/Rzq7nMz.png
+[8]: http://i.imgur.com/bv1S40t.png
+[9]: http://i.imgur.com/yUWPbrd.png
+[10]: http://i.imgur.com/60ktwD9.png
 ## Known issues
 - LFG Group Info window title doesen't update when selecting different LFGs
-- Large messages may temporary leave empty space in chat, until new messages fill it - **UPDATE:** kinda fixed by using collapsed messages, but still buggy sometimes
 - Chat may not automatically scroll to bottom after switching tabs
-- Chat colors and tabs can't be configured (colors may become configurable via in-game chat later on)
+- Chat colors can't be configured
 - Font size can't be configured
-- Chat window size can't be configured
 - Some system messages may be missing or not formatted correctly (report these with screenshots if possible)
 - When inspecting via the "Inspect" button, the inspected person's window must be closed before inspecting someone else
 - When whispering via "Whisper" button, chat must be open (like when pasting dps with ShinraMeter)
