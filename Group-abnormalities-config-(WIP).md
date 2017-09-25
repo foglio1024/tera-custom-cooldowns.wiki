@@ -5,7 +5,10 @@
       4600,4610,4611,4613,5000003,                 <!--Crystalbind-->
       4830,4831,4833,4841,4886,                    <!--Bravery-->
       4861,4953,4955,                              <!--Canephora-->
-      7777015                                      <!--Combat accelerator-->
+      7777015,                                     <!--Combat accelerator-->
+      910,911,912,913,916,999010000,               <!--Noctenium infusion-->
+      920,921,922,                                 <!--Noctenium elixir-->
+      14400001,14400002,14400003,14400004          <!--Seal, emblem, etc-->
     </Abnormals>
     <Abnormals class="Priest">
       201,202,805100,805101,805102,98000109,       <!--Shakan-->
@@ -19,7 +22,8 @@
       601,602,603,                                 <!--Titanic wrath-->
       700330,                                      <!--Mp aura-->
       700230,700231,800132,700233,                 <!--Crit resistance aura-->
-      700730,700731                                <!--Swift aura-->
+      700730,700731,                               <!--Swift aura-->
+      700100                                       <!--Vow-->
     </Abnormals>
   </GroupAbnormals>
 ```
