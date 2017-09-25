@@ -12,12 +12,12 @@
     </Abnormals>
     <Abnormals class="Priest">
       201,202,805100,805101,805102,98000109,       <!--Shakan-->
-      800600,800601,800602,800603,800604,98000110, <!--Balder-->
+      805600,805601,805602,805603,805604,98000110, <!--Balder-->
       800300,800301,800302,800303,800304,          <!--Kaia's Shield-->
       801500,801501,801502,801503,98000107,        <!--Energy stars-->
     </Abnormals>
     <Abnormals class="Elementalist">
-      98000108,                                    <!--Thrall of protection-->
+      27120,                                       <!--Thrall of protection-->
       700630,700631,                               <!--Titanic fury-->
       601,602,603,                                 <!--Titanic wrath-->
       700330,                                      <!--Mp aura-->
