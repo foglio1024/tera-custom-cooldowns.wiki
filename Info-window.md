@@ -73,16 +73,16 @@ The following is an example including guild bams and current caimans event in Te
 <?xml version="1.0" encoding="utf-8"?>
 <Events>
   <EventGroup name="Guild BAM" remote="true">
-    <Event name="Anansha" days="Tuesday,Friday" start="22" end="23" color="a8e8a7" />
-    <Event name="Frygaras" days="Wednesday,Sunday" start="19" end="23" color="a8e8a7" />
-    <Event name="Sabranak" days="Monday,Thursday" start="13" end="23" color="a8e8a7" />
+    <Event name="Anansha" days="Tuesday,Friday" start="22:00" end="23:00" color="a8e8a7" />
+    <Event name="Frygaras" days="Wednesday,Sunday" start="19:00" end="23:00" color="a8e8a7" />
+    <Event name="Sabranak" days="Monday,Thursday" start="13:00" end="23:00" color="a8e8a7" />
   </EventGroup>
   <EventGroup name="Caimans">
-    <Event name="Big caiman spawn" days="Sunday,Saturday" start="14" duration="0" color="ffc43a" />
-    <Event name="Big caiman spawn" days="Sunday,Saturday" start="16" duration="0" color="ffc43a" />
-    <Event name="Big caiman spawn" days="*" start="18" duration="0" color="ffc43a" />
-    <Event name="Big caiman spawn" days="*" start="20" duration="0" color="ffc43a" />
-    <Event name="Big caiman spawn" days="*" start="22" duration="0" color="ffc43a" />
+    <Event name="Big caiman spawn" days="Sunday,Saturday" start="14:00" duration="0:00" color="ffc43a" />
+    <Event name="Big caiman spawn" days="Sunday,Saturday" start="16:00" duration="0:00" color="ffc43a" />
+    <Event name="Big caiman spawn" days="*" start="18:00" duration="0:00" color="ffc43a" />
+    <Event name="Big caiman spawn" days="*" start="20:00" duration="0:00" color="ffc43a" />
+    <Event name="Big caiman spawn" days="*" start="22:00" duration="0:00" color="ffc43a" />
   </EventGroup>
 </Events>
 ```
@@ -90,7 +90,7 @@ The following is an example including guild bams and current caimans event in Te
 Starting with v0.8.9 you'll be able to include periods of time in the event groups definitions:
 ```xml
 <EventGroup name="Battleground Jackpots" start="14/08/2017" end="27/08/2017">
-    <Event name="Corsair's Stronghold" days="Saturday,Sunday" start="14" duration="3" color="ffc89b"/>
+    <Event name="Corsair's Stronghold" days="Saturday,Sunday" start="14:00" duration="3:00" color="ffc89b"/>
    ...
 </EventGroup>
 ```
