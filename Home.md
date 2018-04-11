@@ -13,7 +13,7 @@ Just open the application before starting tera (just like DPS meter).
 TCC runs minimized in system tray. Right click icon to close the app; double click to show settings window.
 
 ## Manual icon database download
-Sometimes TCC is unable to check for database updates for some users. If this happens you can download it manually from [this repository](https://github.com/Foglio1024/tera-used-icons) by clicking `Clone or download` > `Download ZIP`.
+Sometimes TCC is unable to check for database updates for some users. If this happens you can download it manually from [this repository](https://github.com/Foglio1024/tera-used-icons) by clicking `Clone or download` > `Download ZIP` and extracting everything in `TCC/resources/images/`.
 
 ## [Install instructions for dummies](https://foglio1024.github.io/Tera-custom-cooldowns/)
 
