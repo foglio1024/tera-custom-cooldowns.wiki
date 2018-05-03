@@ -6,6 +6,15 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/foglio1024)
 
+## FAQ
+- ** How can I stream TERA including TCC?**
+  - Use Screen Capture mode.
+- ** I want to revert my chat, but after restoring the file my ingame chat is still broken.**
+  - Try to resize it or just reset UI settings. 
+- **How do I remove ingame UI?**
+   - Check the dedicated [wiki page](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal "wiki page").
+- **TCC is still not working. What do?**
+   - Make sure that you meet the [requirements](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#install-instructions-for-dummies "requirements") and that you followed the [instructions](https://foglio1024.github.io/Tera-custom-cooldowns/ "instructions") correctly.
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
 **Note:** UI will not be showed if Tera is in Fullscreen mode, so run Tera in ***Windowed*** or ***Windowed Fullscreen*** modes to be able to see it.
