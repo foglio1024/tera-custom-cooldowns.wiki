@@ -7,9 +7,9 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 [![Donate](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/foglio1024)
 
 ## FAQ
-- ** How can I stream TERA including TCC?**
+- **How can I stream TERA including TCC?**
   - Use Screen Capture mode.
-- ** I want to revert my chat, but after restoring the file my ingame chat is still broken.**
+- **I want to revert my chat, but after restoring the file my ingame chat is still broken.**
   - Try to resize it or just reset UI settings. 
 - **How do I remove ingame UI?**
    - Check the dedicated [wiki page](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal "wiki page").
