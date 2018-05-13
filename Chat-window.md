@@ -1,7 +1,7 @@
 ## Proxy
 ### **Disclaimer:** some Tera publishers are against the use of software like tera-proxy (and even Shinra or TCC), so if your publisher decides to ban everyone who uses proxy and other software, I won't be responsible for any account ban, new elin-locked classes or Argon invasions.
 
-An MMORPG chat is one of the most important ways to interact with the game and other players, therefore also TCC chat requires a way to send inputs to the game, such as requesting a tooltip for a clicked item or details for a LFG advertisement. TCC achieves this by using tera-proxy, which allows TCC to send data to Tera servers. More info about tera-proxy can be found [here](https://meishuu.github.io/tera-proxy/). **It's suggested to download Pinkie's proxy version on [Tera Mods discord](https://discord.gg/ExDk2ry)**. The module which allows proxy-TCC communication can be found [here](https://github.com/Foglio1024/tcc-stub). 
+An MMORPG chat is one of the most important ways to interact with the game and other players, therefore also TCC chat requires a way to send inputs to the game, such as requesting a tooltip for a clicked item or details for a LFG advertisement. TCC achieves this by using tera-proxy, which allows TCC to send data to Tera servers. More info about tera-proxy can be found [here](https://meishuu.github.io/tera-proxy/). **It's suggested to download Caali's proxy version on [Tera Proxy discord](https://discord.gg/maqBmJV)**, but any updated version will work. The module which allows proxy-TCC communication can be found [here](https://github.com/Foglio1024/tcc-stub). 
 
 ## S1UI_Chat2.gpk
 
@@ -12,14 +12,15 @@ Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk 
 ### How to install tcc-stub module
 - Go to the module repository [here](https://github.com/Foglio1024/tcc-stub) and press **Clone or download** --> **Download ZIP**. 
 - Open your tera-proxy folder and go to **/bin/node_modules**.
-- Create a new folder **tcc-stub** and extract index.js there.
+- Create a new folder **tcc-stub** and extract everything there (or just module.json if you're using Caali's proxy)
+
 
 ## Features overview
 - No censored words
 - Mentions highlight
 - Point of interest text displays location name
 - WTS/WTB/WTT messages redirected from Global to Trade 
-- +12 and +15 dedicated channels
+- +7, +8 and +9 dedicated channels
 - Configurable message cap
 - Message number count
 - Timestamps
@@ -42,24 +43,23 @@ A custom tooltip with interaction options will be displayed when clicking a play
 
 **Note**: the Block action will not show any confirmation window before adding someone to block list (like it was before last patch).
 
+#### Moongourd integration
+Since v1.0, a new button was added to player tooltip. Hovering this button will show the 5 most recent moongourd parses for the selected player.
+
 ### Point of interest
 ![poi](http://i.imgur.com/8AzHxdJ.png)
 
-Linked locations will display <Region - Area> instead of \<Point of interest.\>. Hovering a location will display its map as shown [here](https://www.youtube.com/watch?v=-E2PUrQXG8M).
-
-All normal map markers (npc, dungeons) and zone names are not displayed for now. I'm not sure if I'll add those later on.
-
-UPDATE: this could be changed later so that TCC will show ingame map instead of custom one.
+Linked locations will display <Region - Area> instead of \<Point of interest.\>. 
 
 ### Trade messages redirection
 ![trade](http://i.imgur.com/PTLVKgZ.png)
 
-Global messages containing WTB/WTS/WTT keywords will be moved to a custom channel labeled as "Global" but having Trade chat color.
+Global messages containing WTB/WTS/WTT keywords will be moved to a custom channel labeled as "Global" but using Trade chat color.
 
 ### Enchant channel
 ![enchant](http://i.imgur.com/q4OM1qw.png)
 
-System messages of +12 and +15 enchants will be moved to respective custom channels, displaying only the player name and the enchanted item.
+System messages of +7, +8 and +9 enchants will be moved to respective custom channels, displaying only the player name and the enchanted item.
 
 ### Spam filter
 ![spam](http://i.imgur.com/VmFUn1i.png)
@@ -84,14 +84,6 @@ Instead of showing in whisper, applies will have their own channel and message d
 ![trade](http://i.imgur.com/gJpuwsd.png)
 
 Broker offers will be displayed in a custom message design, with Accept and Decline buttons, starting and offered prices. The buyer's name will be displayed as message author and it will be possible to click on it to show common interaction functions (whisper, inspect, etc) like any other message.
-
-
-### Misc
-**Collapsed messages**
-
-![collapsed](http://i.imgur.com/x6f5owy.png)
- 
-When a message extends on multiple rows, it will be collapsed when new messages are received. The tip of the message's header will be colored in gray and the full message will be shown by passing mouse over it.
 
 ## Chat window interaction
 TCC chat does not provide a text input, so you'll have to use the ingame chatbox to write messages. The best way to keep things clean is to make an empty tab in ingame chat, and place TCC chat inside it, leaving the input text box under it.
