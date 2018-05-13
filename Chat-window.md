@@ -5,7 +5,7 @@ An MMORPG chat is one of the most important ways to interact with the game and o
 
 ## S1UI_Chat2.gpk
 
-Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file, which can be found [here](https://github.com/neowutran/S1UI_chat2/blob/master/S1UI_Chat2.gpk) (thanks to Neowutran and Gl0 for finding a way to make it work).
+Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file, which can be found [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/S1UI_Chat2.gpk) (thanks to Neowutran and Gl0 for finding a way to make it work).
 
 **Note:** this version of the chat gpk doesen't show any message.
 
