@@ -1,3 +1,7 @@
+## v1.0 Update
+Starting with v1.0, you can configure buffs displayed for group members by using a dedicated window. The config window can be accessed via the cogwheel button or via settings window.
+
+## [Deprecated]
 Starting with v0.8.23, abnormalities shown in group window will be configurable. These settings will be stored in `tcc-config.xml`. If the file does not contain them, default ones will be created as follows:
 
 ```xml
