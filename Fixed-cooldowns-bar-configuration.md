@@ -1,3 +1,7 @@
+## v1.0 Update
+Starting with v1.0, skills can be configured directly via UI. Click the settings button next to cooldown bar and drag any skill, item or buff to the cooldown bar, then you can drag them to reorder.
+
+## [Deprecated]
 Skills showed in fixed mode can be configured via xml file located in `{TCC folder}/resources/config/{class}-skills.xml`.
 
 If this file doesen't exist, TCC will create a default one.
