@@ -72,6 +72,9 @@ Restyle of player right-click menu. It shows when clicking names of players in c
 - Whisper button
 - Moongourd info button
 
+## Info window
+This window displays various info about your characters, like dungeon runs, credits, tokens, gear level and exp.
+
 ## Floating button
 A small black bar hidden in the left border of the screen. Can be expanded by passing mouse over it, to show LFG button, Info window button, Settings button.
 
