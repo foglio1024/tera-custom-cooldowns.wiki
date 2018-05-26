@@ -33,7 +33,7 @@ Shows flight energy with clean design.
 #### Main differences with ingame UI
 - Appears only when flight energy is below maximum
 
-## LFG window - `proxy``gpk`
+## LFG window - `proxy` `gpk`
 Shows the list of current LFG listings.
 #### Main differences with ingame UI
 - Can be set to hide WTS/WTB/WTT messages
