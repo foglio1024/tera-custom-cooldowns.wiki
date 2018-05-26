@@ -33,7 +33,7 @@ Shows flight energy with clean design.
 #### Main differences with ingame UI
 - Appears only when flight energy is below maximum
 
-## LFG window `proxy`
+## LFG window - `proxy`
 Shows the list of current LFG listings.
 #### Main differences with ingame UI
 - Can be set to hide WTS/WTB/WTT messages
@@ -41,7 +41,7 @@ Shows the list of current LFG listings.
 - Trade LFGs are showed using default trade chat color
 - Shows applicants list (`Shift+Y` window ingame) merged into player's LFG with buttons to Accept/Inspect/Decline
 
-## Group window `proxy for some features`
+## Group window - `proxy for some features`
 Displays party/raid members and group-related options.
 #### Main differences with ingame UI
 - Displayed buffs can be configured
@@ -49,7 +49,7 @@ Displays party/raid members and group-related options.
 - Members are ordered in 3 different columns depending on their role
 - Displays group size, alive/ready members counters
 
-## Chat window `proxy` `gpk`
+## Chat window - `proxy` `gpk`
 Fully configurable chat rework, showing extra info with better design.
 #### Main differences with ingame UI
 - LFG messages are displayed in a separate row to avoid spam
@@ -65,7 +65,7 @@ Fully configurable chat rework, showing extra info with better design.
 - Linked locations show the actual name of the location
 - Twitch channel showing messages from your Twitch chat
 
-## Player menu `proxy`
+## Player menu - `proxy`
 Restyle of player right-click menu. It shows when clicking names of players in chat (ingame and TCC), LFG window (ingame and TCC), friend list.
 #### Main differences with ingame UI
 - Inspect button
