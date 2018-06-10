@@ -3,7 +3,7 @@ Download [this file](https://cdn.discordapp.com/attachments/214778491776794624/3
 #### List of GPK related to TCC UI elements
 | TCC window  | GPK file |
 | :------------ | :------------ |
-| Character window  | `S1UI_ChatWindow.gpk`  |
+| Character window  | `S1UI_CharacterWindow.gpk`  |
 | Class window  |  - |
 | Group window | `S1UI_PartyWindow.gpk`  `S1UI_PartyWindowRaidInfo.gpk` |
 | Boss window | `S1UI_GageBoss.gpk` |
