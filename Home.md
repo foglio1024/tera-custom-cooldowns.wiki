@@ -1,3 +1,5 @@
+TCC is a material design-like style replacement for some of the TERA Online UI elements. 
+
 ## Requirements
 Same requirements as [ShinraMeter](https://github.com/neowutran/ShinraMeter/wiki#prerequisite).
 
