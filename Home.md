@@ -17,6 +17,11 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
    - Check the dedicated [wiki page](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal "wiki page").
 - **TCC is still not working. What do?**
    - Make sure that you meet the [requirements](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#install-instructions-for-dummies "requirements") and that you followed the [instructions](https://foglio1024.github.io/Tera-custom-cooldowns/ "instructions") correctly.
+- **I press X button but it does nothing.**
+   - Most of interactive features in TCC require proxy (and some of these require modded S1UI_Chat2.gpk too). Here's a list of these features:
+      - Leave party, Loot settings, Disband party, Delegate leader, Kick player, Add to friends, Remove friend, Invite to party, Invite to guild, Inspect, Open LFG window, Accept LFG apply, Refuse LFG apply, Post/Edit LFG message, Publicize LFG message, Remove LFG message, Apply to LFG, Reset instance, Block/Unblock user, Show player menu, anything else related to chat.
+
+   So make sure that your proxy is running, that tcc-stub is installed correctly and that TCC is connected to it.
 ## Basic usage
 Just open the application before starting tera (just like DPS meter).
 **Note:** UI will not be showed if Tera is in Fullscreen mode, so run Tera in ***Windowed*** or ***Windowed Fullscreen*** modes to be able to see it.
