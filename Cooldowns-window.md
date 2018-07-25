@@ -38,7 +38,7 @@ Skills already on the bar can be reordered by dragging them or removed by using 
 ![Imgur](https://i.imgur.com/xeps5n1.png)
 
 
-### Skills config window
+## Skills config window
 ![Imgur](https://i.imgur.com/dd7aQLH.png)
 
 This window shows four lists of skills, items and abnormalities (buffs/debuffs):
