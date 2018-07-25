@@ -92,7 +92,7 @@ The chat window behaves in a slightly different way compared to the other ones. 
 **Note:** when the chat window is hidden, it will NOT be clickthru, so make sure to move your mouse away from it before switching out of the game's UI mode, or it will block your mouse clicks preventing you from using skills.
 When the chat is not visible, you can move mouse over it to make it reappear. The 15 seconds timer will restart once the mouse is moved out of it and it will not run as long as the mouse is still over of the window.
 
-## Custom chat tabs config - quick guide
+## Tabs customization guide
 
 The popup opened by the cogwheel icon in chat window will now display the "Tabs" tab:
 
