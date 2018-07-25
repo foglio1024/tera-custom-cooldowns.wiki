@@ -1,5 +1,5 @@
-* [Home][home]
-* [TCC windows][overview]
+ * [Home][home]
+ * [TCC windows][overview]
    * [Cooldowns window][cd-win]
    * [Boss window][boss-win]
    * [Character window][char-win]
@@ -10,8 +10,7 @@
    * [Group window][group-win]
    * [Chat window][chat-win]
    * [Info window][info-win]
-
-* [Ingame UI removal][ui-removal]
+ * [Ingame UI removal][ui-removal]
 ***
 <details><summary>Deprecated stuff</summary>
 
