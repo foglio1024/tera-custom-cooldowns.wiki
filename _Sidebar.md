@@ -13,8 +13,6 @@
 
 * [Ingame UI removal][ui-removal]
 ***
-
-
 <details><summary>Deprecated stuff</summary>
 
 - [Fixed cooldowns bar config][d-fixed-cd-bar-config]
