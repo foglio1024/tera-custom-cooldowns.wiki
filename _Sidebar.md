@@ -34,7 +34,7 @@
      * [Remote guild BAMs update](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#remote-guild-bams-update)
      * [Guild BAM notification on Discord](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#guild-bam-notifications-on-discord)
  * **[Ingame UI removal][ui-removal]**
- * **[Settings][https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Settings] **
+ * **[Settings](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Settings)**
 ***
 <details><summary>Deprecated stuff</summary>
 
