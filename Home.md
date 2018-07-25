@@ -10,18 +10,38 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 ## [Install instructions for dummies](https://foglio1024.github.io/Tera-custom-cooldowns/)
 
-## FAQ
-- **How can I stream TERA including TCC?**
+## FAQs
+- ### **How can I stream TERA including TCC?**
   - Use Screen Capture mode.
-- **I want to revert my chat, but after restoring the file my ingame chat is still broken.**
+- ### **I want to revert my chat, but after restoring the file my ingame chat is still broken.**
   - Try to resize it or just reset UI settings. 
-- **How do I remove ingame UI?**
+- ### **How do I remove ingame UI?**
    - Check the dedicated [wiki page](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal "wiki page").
-- **TCC is still not working. What do?**
+- ### **TCC is still not working. What do?**
    - Make sure that you meet the [requirements](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#install-instructions-for-dummies "requirements") and that you followed the [instructions](https://foglio1024.github.io/Tera-custom-cooldowns/ "instructions") correctly.
-- **I press X button but it does nothing.**
+- ### **I press X button but it does nothing.**
    - Most of interactive features in TCC require proxy (and some of these require modded S1UI_Chat2.gpk too). Here's a list of these features:
-      - Leave party, Loot settings, Disband party, Delegate leader, Kick player, Add to friends, Remove friend, Invite to party, Invite to guild, Inspect, Open LFG window, Accept LFG apply, Refuse LFG apply, Post/Edit LFG message, Publicize LFG message, Remove LFG message, Apply to LFG, Reset instance, Block/Unblock user, Show player menu, anything else related to chat.
+      - Leave party
+      - Loot settings
+      - Disband party
+      - Delegate leader
+      - Kick player
+      - Add to friends
+      - Remove friend 
+      - Invite to party
+      - Invite to guild
+      - Inspect
+      - Open LFG window
+      - Accept LFG apply
+      - Refuse LFG apply
+      - Post/Edit LFG message
+      - Publicize LFG message 
+      - Remove LFG message
+      - Apply to LFG
+      - Reset instance
+      - Block/Unblock user 
+      - Show player menu 
+      - anything else related to chat.
 
    So make sure that your proxy is running, that tcc-stub is installed correctly and that TCC is connected to it.
 ## Basic usage
