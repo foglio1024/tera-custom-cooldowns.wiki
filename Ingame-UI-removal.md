@@ -1,4 +1,4 @@
-Download [this file](https://cdn.discordapp.com/attachments/214778491776794624/340556768046481409/UI-Removal.zip) and follow the instructions inside to remove ingame UI items you don't need (thanks Kourinn).
+Download [this file](https://cdn.discordapp.com/attachments/214778491776794624/340556768046481409/UI-Removal.zip) and follow the instructions inside to remove ingame UI items **following this table** you don't need (thanks Kourinn).
 
 #### List of GPK related to TCC UI elements
 | TCC window  | GPK file |
