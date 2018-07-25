@@ -8,7 +8,7 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/foglio1024)
 
-## [Install instructions for dummies](https://foglio1024.github.io/Tera-custom-cooldowns/)
+## [Installation guide](https://foglio1024.github.io/Tera-custom-cooldowns/)
 
 ## FAQs
 - ### **How can I stream TERA including TCC?**
