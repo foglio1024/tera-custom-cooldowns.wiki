@@ -8,6 +8,9 @@
    * [한국어](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#%ED%95%9C%EA%B5%AD%EC%96%B4)
  * **[TCC windows][overview]**
    * [Cooldowns window][cd-win]
+     * [Normal mode](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Cooldowns-window#normal-mode)
+     * [Fixed mode](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Cooldowns-window#fixed-mode)
+       * [Skills config window](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Cooldowns-window#skills-config-window)
    * [Boss window][boss-win]
    * [Character window][char-win]
    * [Buffs window][buffs-win]
