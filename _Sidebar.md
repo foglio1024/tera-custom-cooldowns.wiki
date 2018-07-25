@@ -1,5 +1,5 @@
-0. [Home][home]
-1. [TCC windows][overview]
+* [Home][home]
+* [TCC windows][overview]
    * [Cooldowns window][cd-win]
    * [Boss window][boss-win]
    * [Character window][char-win]
@@ -9,8 +9,9 @@
    * [LFG window][lfg-win]
    * [Group window][group-win]
    * [Chat window][chat-win]
+   * [Info window][info-win]
 
-
+* [Ingame UI removal][ui-removal]
 ***
 
 
@@ -32,5 +33,7 @@
 [lfg-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/LFG-window
 [group-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Group-window
 [chat-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window
+[info-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window
+[ui-removal]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal
 [d-fixed-cd-bar-config]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/DEPRECATED---Fixed-cooldowns-bar-configuration
 [d-group-abnormal-config]:https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/DEPRECATED---Group-abnormalities-config
