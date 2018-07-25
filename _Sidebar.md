@@ -1,4 +1,12 @@
  * **[Home][home]**
+   * [Requirements](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#requirements)
+   * [Download & Changelogs](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#download--changelogs)
+   * [Installation guide](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#installation-guide)
+   * [FAQs](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#faqs)
+   * [Basic usage](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#basic-usage)
+   * [Manual icon databse download](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#manual-icon-database-download)
+   * [한국어](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#%ED%95%9C%EA%B5%AD%EC%96%B4)
+
  * **[TCC windows][overview]**
    * [Cooldowns window][cd-win]
    * [Boss window][boss-win]
