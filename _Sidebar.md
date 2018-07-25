@@ -28,6 +28,11 @@
      * [Known issues](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#known-issues)
      * [Limitations without proxy](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#limitations-if-tera-proxy-is-not-available)
    * [Info window][info-win]
+     * [Timeline](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#timeline)
+     * [Vanguard info](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#vanguard-initiative-info)
+     * [Dungeons info](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#dungeons-info)
+     * [Remote guild BAMs update](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#remote-guild-bams-update)
+     * [Guild BAM notification on Discord](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#guild-bam-notifications-on-discord)
  * **[Ingame UI removal][ui-removal]**
 ***
 <details><summary>Deprecated stuff</summary>
