@@ -8,6 +8,8 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/foglio1024)
 
+## [Install instructions for dummies](https://foglio1024.github.io/Tera-custom-cooldowns/)
+
 ## FAQ
 - **How can I stream TERA including TCC?**
   - Use Screen Capture mode.
@@ -31,7 +33,6 @@ TCC runs minimized in system tray. Right click icon to close the app; double cli
 ## Manual icon database download
 Sometimes TCC is unable to check for database updates for some users. If this happens you can download it manually from [this repository](https://github.com/Foglio1024/tera-used-icons) by clicking `Clone or download` > `Download ZIP` and extracting everything in `TCC/resources/images/`.
 
-## [Install instructions for dummies](https://foglio1024.github.io/Tera-custom-cooldowns/)
 
 
 ## 한국어
