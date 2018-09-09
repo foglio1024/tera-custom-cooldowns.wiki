@@ -7,6 +7,8 @@ An MMORPG chat is one of the most important ways to interact with the game and o
 
 Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file, which can be found [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/S1UI_Chat2.gpk) (thanks to Neowutran and Gl0 for finding a way to make it work).
 
+**UPDATE:** a new version of S1UI_Chat2.gpk based on Patch 75 UI revamp can be found [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/p75/S1UI_Chat2.gpk).
+
 **Note:** this version of the chat gpk doesen't show any message.
 
 ### How to install tcc-stub module
