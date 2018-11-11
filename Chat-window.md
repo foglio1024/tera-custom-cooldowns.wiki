@@ -11,6 +11,8 @@ Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk 
 
 **Note:** this version of the chat gpk doesen't show any message.
 
+### Warning: make sure you have proxy running before starting the game with this gpk, as it generates invalid chat messages that are sent to server if proxy is not there to block them.
+
 ### How to install S1UI_Chat2.gpk (old UI)
 - Download `S1UI_Chat2.gpk` from [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/S1UI_Chat2.gpk)
 - Follow [Ingame UI removal](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal) instructions, but use the previously downloaded file instead of empty gpk
