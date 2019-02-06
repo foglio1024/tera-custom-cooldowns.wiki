@@ -41,7 +41,7 @@ Skills already on the bar can be reordered by dragging them or removed by using 
 ### Skills config window
 ![Imgur](https://i.imgur.com/dd7aQLH.png)
 
-This window shows four lists of skills, items and abnormalities (buffs/debuffs):
+This window (opened by using the button above main bar or `Ctrl+K` shortcut) shows four lists of skills, items and abnormalities (buffs/debuffs):
 - **Skills** list shows all the skills available for the current class (except the ones without cooldown)
 - **Items** list shows all the items having a cooldown after being used
 - **Abnormalities** list shows all game abnormalities
