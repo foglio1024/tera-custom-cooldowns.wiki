@@ -65,6 +65,13 @@ BasicFont_B=stuff2
 
 When one of your characters' name is written in chat, that message's header is highlighted. TCC will check if the message contains any of the names of the character on the current account.
 
+#### Mentions popup
+![mentions_popup](https://i.imgur.com/BB1ft70.png)
+
+Tabs will show a counter for mentions next their name. Hovering this number will show a popup containing all the mentions in that tab. If you press `Go to` on a mention message, it will scroll the chat to that message. Pressing the `X` button will remove that mention from all the tabs containing it. The `Clear all` button will remove all the mentions and the counter.
+
+
+
 ### Custom player tooltip
 ![tooltip](http://i.imgur.com/ZTZzDxF.png)
 
