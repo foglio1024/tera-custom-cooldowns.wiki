@@ -2,7 +2,7 @@ TCC is a material design-like style replacement for some of the TERA Online UI e
 
 ### Important note
 As opposed to what many people think, TCC was not meant to increase TERA fps. Some people report to have had fps gains by removing ingame UI and using TCC only. This may be true on some setups, but in general having an additional graphical application running on top of your game is likely to negatively affect game performance in low-mid tier computers. 
-As TCC is a graphical application rendering many items with animations in real time, it will require a certain amount of CPU/GPU resources. If this is too much for your system you'll notice fps drops, stuttering, slowing down of other software or proxy modules (including frequent ghosting if you're using paid SP). If this is the case consider tweaking TCC settings to:
+As TCC is a graphical application rendering many items with animations in real time, it will require a certain amount of CPU/GPU resources. If this is too much for your system you'll notice fps drops, stuttering, slowing down of other software or proxy modules. If this is the case consider tweaking TCC settings to:
 - remove TCC elements you may not need
 - disable some other features like party members MP, buffs, chat messages animations, etc.
 - disable high priority
