@@ -19,8 +19,10 @@ Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk 
 
 ### How to install S1UI_Chat2.gpk (new UI)
 - Download `S1UI_Chat2.gpk` from [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/p75/S1UI_Chat2.gpk)
-- Optional: Download `S1UI_Balloon.gpk` from [here](https://cdn.discordapp.com/attachments/436886282413539329/488372465928765453/S1UI_Balloon.gpk) to fix chat balloons text color
 - Follow [Ingame UI removal](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal) instructions, but use the previously downloaded files instead of empty gpk
+
+#### Patch 74 or older
+- Download `S1UI_Balloon.gpk` from [here](https://cdn.discordapp.com/attachments/436886282413539329/488372465928765453/S1UI_Balloon.gpk) to fix chat balloons text color
 - Open your `TERA/Client/S1Game/Localization/<region>/GFxUI` file with notepad and do the following:
    1. find the lines starting with `NormalFont` and `NormalFont_B` 
    2. duplicate them and replace `NormalFont` with `BasicFont`
@@ -35,8 +37,6 @@ BasicFont=stuff
 BasicFont_B=stuff2
 ...
 ```
-
-**Note:** `S1UI_Balloon.gpk` and GFxUI modification are not required for client version 75 or newer (awaken 2 patch).
 
 ### How to install tcc-stub module
 - Go to the module repository [here](https://github.com/Foglio1024/tcc-stub) and press **Clone or download** --> **Download ZIP**. 
