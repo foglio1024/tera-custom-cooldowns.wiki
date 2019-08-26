@@ -1,48 +1,21 @@
-## Proxy
-### **Disclaimer:** some Tera publishers are against the use of software like tera-proxy (and even Shinra or TCC), so if your publisher decides to ban everyone who uses proxy and other software, I won't be responsible for any account ban, new elin-locked classes or Argon invasions.
+## TERA Toolbox
+### **Disclaimer:** some Tera publishers are against the use of software like TERA Toolbox (and even Shinra or TCC), so if your publisher decides to ban everyone who uses Toolbox and other software, I won't be responsible for any account ban, new elin-locked classes or Argon invasions.
 
-An MMORPG chat is one of the most important ways to interact with the game and other players, therefore also TCC chat requires a way to send inputs to the game, such as requesting a tooltip for a clicked item or details for a LFG advertisement. TCC achieves this by using tera-proxy, which allows TCC to send data to Tera servers. More info about tera-proxy can be found [here](https://meishuu.github.io/tera-proxy/). **Download Caali's proxy version on [Tera Proxy discord](https://discord.gg/dUNDDtw)**. The module which allows proxy-TCC communication can be found [here](https://github.com/Foglio1024/tcc-stub). 
+An MMORPG chat is one of the most important ways to interact with the game and other players, therefore also TCC chat requires a way to send inputs to the game, such as requesting a tooltip for a clicked item or details for a LFG advertisement. TCC achieves this by using TERA Toolbox, which allows TCC to send data to Tera servers. More info about TERA Toolbox can be found on [TERA Toolbox discord](https://discord.gg/dUNDDtw)**. The module which allows Toolbox-TCC communication can be found [here](https://github.com/Foglio1024/tcc-stub). 
 
 ## S1UI_Chat2.gpk
 
-Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file, which can be found [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/S1UI_Chat2.gpk) (thanks to Neowutran and Gl0 for finding a way to make it work).
-
-**UPDATE:** a new version of S1UI_Chat2.gpk based on Patch 75 UI revamp can be found [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/p75/S1UI_Chat2.gpk).
+Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file (thanks to Neowutran and Gl0 for finding a way to make it work).
 
 **Note:** this version of the chat gpk doesen't show any message.
 
-### Warning: make sure you have proxy running before starting the game with this gpk, as it generates invalid chat messages that are sent to server if proxy is not there to block them.
-
-### How to install S1UI_Chat2.gpk (old UI)
-- Download `S1UI_Chat2.gpk` from [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/S1UI_Chat2.gpk)
-- Follow [Ingame UI removal](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal) instructions, but use the previously downloaded file instead of empty gpk
-
-### How to install S1UI_Chat2.gpk (new UI)
+### How to install S1UI_Chat2.gpk
 - Download `S1UI_Chat2.gpk` from [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/p75/S1UI_Chat2.gpk)
-- Follow [Ingame UI removal](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal) instructions, but use the previously downloaded files instead of empty gpk
-
-#### Patch 74 or older
-- Download `S1UI_Balloon.gpk` from [here](https://cdn.discordapp.com/attachments/436886282413539329/488372465928765453/S1UI_Balloon.gpk) to fix chat balloons text color
-- Open your `TERA/Client/S1Game/Localization/<region>/GFxUI` file with notepad and do the following:
-   1. find the lines starting with `NormalFont` and `NormalFont_B` 
-   2. duplicate them and replace `NormalFont` with `BasicFont`
-
-You should end up with the following:
-```ini
-[Fonts]
-...
-NormalFont=stuff
-NormalFont_B=stuff2
-BasicFont=stuff
-BasicFont_B=stuff2
-...
-```
+- Follow [Ingame UI removal](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal) instructions, but use the previously downloaded files instead of empty gpk.
 
 ### How to install tcc-stub module
-- Go to the module repository [here](https://github.com/Foglio1024/tcc-stub) and press **Clone or download** --> **Download ZIP**. 
-- Open your tera-proxy folder and go to **/bin/node_modules**.
-- Create a new folder **tcc-stub** and extract everything there (or just module.json if you're using Caali's proxy)
-
+If you installed TCC as a module via Toolbox's `Get More Mods` tab, tcc-stub will be already downloaded as a dependency.
+For manual install you can find the repository [here](https://github.com/Foglio1024/tcc-stub)
 
 ## Features overview
 - No censored words
@@ -113,7 +86,7 @@ Currently advertised LFG messages will be shown on a bar on top of the chat tabs
 
 ![apply](http://i.imgur.com/GrQbxiF.png)
 
-Instead of showing in whisper, applies will have their own channel and message design, with Accept, Inspect and Decline buttons. All the three buttons require proxy to work.
+Instead of showing in whisper, applies will have their own channel and message design, with Accept, Inspect and Decline buttons. All the three buttons require tcc-stub to work.
 
 ### Custom trade offer design
 
@@ -211,15 +184,13 @@ After all fields are filled, press Connect and you should start seeing messages 
 - LFG Group Info window title doesen't update when selecting different LFGs
 - Chat may not automatically scroll to bottom after switching tabs
 - Chat colors can't be configured
-- Font size can't be configured
 - Some system messages may be missing or not formatted correctly (report these with screenshots if possible)
 - When inspecting via the "Inspect" button, the inspected person's window must be closed before inspecting someone else
-- When whispering via "Whisper" button, chat must be open (like when pasting dps with ShinraMeter)
 - (not really an issue) LFG bar shows only actually advertised lfgs (any lfg which is not being advertised will not be displayed)
 - LFG bar can display duplicated lfgs
 - (not really an issue and can't be done otherwise anyway) High CPU usage when scrolling the chat
 
-## Limitations if tera-proxy is not available
+## Limitations if TERA Toolbox is not available
 - Player tooltips will not be displayed when clicking a player's name in chat
 - Default in-game player tooltips will be displayed when clicking on a player's name in LFG/friendlist windows
 - Clicking TCC's LFGs will not display its LFG details window
