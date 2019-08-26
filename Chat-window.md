@@ -32,6 +32,9 @@ For manual install you can find the repository [here](https://github.com/Foglio1
 - Custom player tooltip displayed when clicking a player's name (works also when clicking player names ingame in LFG/friendlist windows)
 - Custom apply message design
 
+### Typing messages
+TCC chat windows don't have a text box to type in. Messages are typed into ingame modded chat window, which will only display the text box and no messages. So the best way to use TCC chat is to put it on top of ingame chat window (resizing them to be the same size), making ingame text box stick out of the bottom of the overlayed window.
+
 ## Details
 ### Mentions
 ![mentions](http://i.imgur.com/52oENce.png)
