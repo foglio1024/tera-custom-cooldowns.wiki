@@ -19,14 +19,14 @@
    * [LFG window][lfg-win]
    * [Group window][group-win]
    * [Chat window][chat-win]
-     * [Proxy](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#proxy)
+     * [TERA Toolbox](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#tera-toolbox)
      * [S1UI_Chat2.gpk](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#s1ui_chat2gpk)
      * [Features overview](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#features-overview)
      * [Details](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#details)
      * [Chat window interaction](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#chat-window-interaction)
      * [Tabs customization guide](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#tabs-customization-guide)
      * [Known issues](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#known-issues)
-     * [Limitations without proxy](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#limitations-if-tera-proxy-is-not-available)
+     * [Limitations without Toolbox](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#limitations-if-tera-tera-toolbox-is-not-available)
    * [Info window][info-win]
      * [Timeline](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#timeline)
      * [Vanguard info](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#vanguard-initiative-info)
