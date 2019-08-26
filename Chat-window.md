@@ -1,7 +1,7 @@
 ## TERA Toolbox
 ### **Disclaimer:** some Tera publishers are against the use of software like TERA Toolbox (and even Shinra or TCC), so if your publisher decides to ban everyone who uses Toolbox and other software, I won't be responsible for any account ban, new elin-locked classes or Argon invasions.
 
-An MMORPG chat is one of the most important ways to interact with the game and other players, therefore also TCC chat requires a way to send inputs to the game, such as requesting a tooltip for a clicked item or details for a LFG advertisement. TCC achieves this by using TERA Toolbox, which allows TCC to send data to Tera servers. More info about TERA Toolbox can be found on [TERA Toolbox discord](https://discord.gg/dUNDDtw)**. The module which allows Toolbox-TCC communication can be found [here](https://github.com/Foglio1024/tcc-stub). 
+An MMORPG chat is one of the most important ways to interact with the game and other players, therefore also TCC chat requires a way to send inputs to the game, such as requesting a tooltip for a clicked item or details for a LFG advertisement. TCC achieves this by using TERA Toolbox, which allows TCC to send data to Tera servers. More info about TERA Toolbox can be found in **[TERA Toolbox discord](https://discord.gg/dUNDDtw)**. The module which allows Toolbox-TCC communication can be found [here](https://github.com/Foglio1024/tcc-stub). 
 
 ## S1UI_Chat2.gpk
 
@@ -15,7 +15,7 @@ Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk 
 
 ### How to install tcc-stub module
 If you installed TCC as a module via Toolbox's `Get More Mods` tab, tcc-stub will be already downloaded as a dependency.
-For manual install you can find the repository [here](https://github.com/Foglio1024/tcc-stub)
+For manual install you can find the repository [here](https://github.com/Foglio1024/tcc-stub).
 
 ## Features overview
 - No censored words
