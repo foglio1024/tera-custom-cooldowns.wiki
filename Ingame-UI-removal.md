@@ -8,7 +8,7 @@ Download [this file](https://cdn.discordapp.com/attachments/214778491776794624/3
 | Group window | `S1UI_PartyWindow.gpk`  `S1UI_PartyWindowRaidInfo.gpk` |
 | Boss window | `S1UI_GageBoss.gpk`  `S1UI_TargetInfo.gpk` |
 | Buffs window | `S1UI_Abnormality.gpk` |
-|Chat window |`S1UI_Chat2.gpk` (*use modded file from [here](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#s1ui_chat2gpk "here") if you plan to use TCC chat* ) |
+|Chat window |follow [chat guide](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window#s1ui_chat2gpk "here") |
 | Flight gauge | `S1UI_ProgressBar.gpk` (*use modded file from [here](https://cdn.discordapp.com/attachments/214778491776794624/446060069717803008/S1UI_ProgressBar.gpk) - thanks **Popato***) |
 | Cooldown window | - |
 | LFG window | `S1UI_PartyBoard.gpk` `S1UI_PartyBoardMemberInfo.gpk` |
