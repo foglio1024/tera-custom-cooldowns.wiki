@@ -1,4 +1,4 @@
-TCC is a material design-like style replacement for some of the TERA Online UI elements. 
+TCC is a custom-style replacement for some of the TERA Online UI elements with improvements and extra features. 
 
 ### Important note
 As opposed to what many people think, TCC was not meant to increase TERA fps. Some people report to have had fps gains by removing ingame UI and using TCC only. This may be true on some setups, but in general having an additional graphical application running on top of your game is likely to negatively affect game performance in low-mid tier computers. 
