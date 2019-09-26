@@ -17,7 +17,24 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/foglio1024)
 
-## [Installation guide](https://foglio1024.github.io/Tera-custom-cooldowns/)
+## Installation
+### TERA Toolbox
+The recommended way to install TCC is to use TERA Toolbox (you can find it in the **[TERA Toolbox discord](https://discord.gg/dUNDDtw)**).
+
+1. Open TERA Toolbox
+2. Switch to `Get More Mods` tab
+![](https://cdn.discordapp.com/attachments/508588652243451937/626694654301175818/unknown.png)
+3. Search for TCC using the filter text box
+![](https://cdn.discordapp.com/attachments/508588652243451937/626695032619139072/unknown.png)
+4. Stop TERA Toolbox first, then press the "TCC (TERA Custom Cooldowns)" install button
+![](https://cdn.discordapp.com/attachments/508588652243451937/626697940571914240/unknown.png)
+5. Start TERA Toolbox again
+![](https://cdn.discordapp.com/attachments/508588652243451937/626698636356616203/unknown.png)
+6. TERA Toolbox will now install TCC and its dependencies automatically. You can follow installation progress in the `Log` view
+![](https://cdn.discordapp.com/attachments/508588652243451937/626699220296007701/unknown.png)
+
+### Standalone (not recommended)
+Standalone Installation guide: https://foglio1024.github.io/Tera-custom-cooldowns/
 
 ## FAQs
 - ### **How can I stream TERA including TCC?**
