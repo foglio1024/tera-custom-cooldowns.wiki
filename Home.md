@@ -32,8 +32,10 @@ The recommended way to install TCC is to use TERA Toolbox (you can find it in th
 ![](https://cdn.discordapp.com/attachments/508588652243451937/626698636356616203/unknown.png)
 6. TERA Toolbox will now install TCC and its dependencies automatically. You can follow installation progress in the `Log` view
 ![](https://cdn.discordapp.com/attachments/508588652243451937/626699220296007701/unknown.png)
-
+---
 ### Standalone (not recommended)
+![](https://media.discordapp.net/attachments/508588652243451937/626702203138211840/unknown.png?width=400&height=200)
+
 Standalone Installation guide: https://foglio1024.github.io/Tera-custom-cooldowns/
 
 ## FAQs
