@@ -18,7 +18,7 @@ https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 [![Donate](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/foglio1024)
 
 ## Installation
-### TERA Toolbox
+### TERA Toolbox [[Video guide]](https://youtu.be/oj4lTq8eMZM)
 The recommended way to install TCC is to use TERA Toolbox (you can find it in the **[TERA Toolbox discord](https://discord.gg/dUNDDtw)**).
 
 1. Open TERA Toolbox
