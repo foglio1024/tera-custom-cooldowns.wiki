@@ -1,3 +1,9 @@
+# TERA Toolbox procedure
+
+Install "UI Remover" mods by Yang from Toolbox's "Get More Mods" tab. This way of removing ingame UI is simpler and cleaner.
+
+# Manual procedure
+
 Download [this file](https://cdn.discordapp.com/attachments/214778491776794624/340556768046481409/UI-Removal.zip) and follow the instructions inside to remove ingame UI items you don't need **following this table** (thanks Kourinn).
 
 #### List of GPK related to TCC UI elements
