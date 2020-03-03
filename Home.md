@@ -7,6 +7,7 @@ As TCC is a graphical application rendering many items with animations in real t
 - disable some other features like party members MP, buffs, chat messages animations, etc.
 - disable high priority
 - disable software rendering if you're on dual GPU system
+- run TCC on integrated GPU and game on dedicated GPU
 
 
 ## Requirements
