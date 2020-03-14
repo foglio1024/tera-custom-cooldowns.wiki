@@ -5,6 +5,9 @@ An MMORPG chat is one of the most important ways to interact with the game and o
 
 ## S1UI_Chat2.gpk
 
+Install `TCC chat link` via Toolbox "Get more mods" tab or manually from ![here](https://github.com/Foglio1024/tcc-chat-link).
+
+### [Deprecated]
 Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file (thanks to Neowutran and Gl0 for finding a way to make it work).
 
 **Note:** this version of the chat gpk doesen't show any message.
