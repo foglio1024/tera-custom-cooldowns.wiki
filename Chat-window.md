@@ -7,14 +7,19 @@ An MMORPG chat is one of the most important ways to interact with the game and o
 
 Install `TCC chat link` via Toolbox "Get more mods" tab or manually from [here](https://github.com/Foglio1024/tcc-chat-link).
 
+### Typing messages
+TCC chat windows don't have a text box to type in. Messages are typed into ingame modded chat window, which will only display the text box and no messages. So the best way to use TCC chat is to put it on top of ingame chat window (resizing them to be the same size), making ingame text box stick out of the bottom of the overlayed window.
+
+**Note:** make sure you lock ingame chat by pressing the bottom-left lock button, else it might randomly break and not allow you to see the input textbox.
+
 ### [Deprecated]
-Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file (thanks to Neowutran and Gl0 for finding a way to make it work).
+~~Since v0.5.9, TCC and tcc-stub require a modified version of the S1UI_Chat2.gpk file (thanks to Neowutran and Gl0 for finding a way to make it work).~~
 
-**Note:** this version of the chat gpk doesen't show any message.
+~~**Note:** this version of the chat gpk doesen't show any message.~~
 
-### How to install S1UI_Chat2.gpk
-- Download `S1UI_Chat2.gpk` from [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/p75/S1UI_Chat2.gpk)
-- Follow [Ingame UI removal](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal) instructions, but use the previously downloaded files instead of empty gpk.
+~~### How to install S1UI_Chat2.gpk~~
+~~- Download `S1UI_Chat2.gpk` from [here](https://github.com/Foglio1024/S1UI_chat2/blob/master/p75/S1UI_Chat2.gpk)~~
+~~- Follow [Ingame UI removal](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal) instructions, but use the previously downloaded files instead of empty gpk.~~
 
 ### How to install tcc-stub module
 If you installed TCC as a module via Toolbox's `Get More Mods` tab, tcc-stub will be already downloaded as a dependency.
@@ -34,9 +39,6 @@ For manual install you can find the repository [here](https://github.com/Foglio1
 - Custom LFG bar on top of the chat
 - Custom player tooltip displayed when clicking a player's name (works also when clicking player names ingame in LFG/friendlist windows)
 - Custom apply message design
-
-### Typing messages
-TCC chat windows don't have a text box to type in. Messages are typed into ingame modded chat window, which will only display the text box and no messages. So the best way to use TCC chat is to put it on top of ingame chat window (resizing them to be the same size), making ingame text box stick out of the bottom of the overlayed window.
 
 ## Details
 ### Mentions
