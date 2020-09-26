@@ -5,7 +5,8 @@ An MMORPG chat is one of the most important ways to interact with the game and o
 
 ## S1UI_Chat2.gpk
 
-Install `TCC chat link` via Toolbox "Get more mods" tab or manually from [here](https://github.com/Foglio1024/tcc-chat-link).
+~~Install `TCC chat link` via Toolbox "Get more mods" tab or manually from [here](https://github.com/Foglio1024/tcc-chat-link).~~
+Since 25/09/2020, TCC chat link has been merged into main TCC Toolbox module, so it will be automatically installed and enabled according to TCC settings.
 
 ### Typing messages
 TCC chat windows don't have a text box to type in. Messages are typed into ingame modded chat window, which will only display the text box and no messages. So the best way to use TCC chat is to put it on top of ingame chat window (resizing them to be the same size), making ingame text box stick out of the bottom of the overlayed window.
