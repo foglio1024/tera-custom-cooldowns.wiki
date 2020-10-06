@@ -23,8 +23,10 @@ TCC chat windows don't have a text box to type in. Messages are typed into ingam
 ~~- Follow [Ingame UI removal](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal) instructions, but use the previously downloaded files instead of empty gpk.~~
 
 ### How to install tcc-stub module
-If you installed TCC as a module via Toolbox's `Get More Mods` tab, tcc-stub will be already downloaded as a dependency.
-For manual install you can find the repository [here](https://github.com/Foglio1024/tcc-stub).
+tcc-stub has been merged into main TCC Toolbox module, meaning it will always be installed together with TCC.
+
+~~If you installed TCC as a module via Toolbox's `Get More Mods` tab, tcc-stub will be already downloaded as a dependency.
+For manual install you can find the repository [here](https://github.com/Foglio1024/tcc-stub).~~
 
 ## Features overview
 - No censored words
