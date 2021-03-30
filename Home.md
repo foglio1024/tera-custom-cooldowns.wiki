@@ -11,8 +11,10 @@ As TCC is a graphical application rendering many items with animations in real t
 
 
 ## Requirements
-Same requirements as [ShinraMeter](https://github.com/neowutran/ShinraMeter/wiki#prerequisite).
-
+| Requirement | Link |
+| ---- | ---- |
+| .NET 5 | https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.4-windows-x64-installer |
+| TERA Toolbox | https://discord.gg/dUNDDtw |
 ## Download & changelogs
 https://github.com/Foglio1024/Tera-custom-cooldowns/releases
 
