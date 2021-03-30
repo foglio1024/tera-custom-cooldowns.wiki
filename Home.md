@@ -34,10 +34,6 @@ The recommended way to install TCC is to use TERA Toolbox (you can find it in th
 6. TERA Toolbox will now install TCC and its dependencies automatically. You can follow installation progress in the `Log` view
 ![](https://cdn.discordapp.com/attachments/508588652243451937/626699220296007701/unknown.png)
 ---
-### Standalone (not recommended)
-![](https://media.discordapp.net/attachments/508588652243451937/626702203138211840/unknown.png?width=400&height=200)
-
-Standalone Installation guide: https://foglio1024.github.io/Tera-custom-cooldowns/
 
 ## FAQs
 - ### **How can I stream TERA including TCC?**
@@ -46,10 +42,8 @@ Standalone Installation guide: https://foglio1024.github.io/Tera-custom-cooldown
   - Try to resize it or just reset UI settings. 
 - ### **How do I remove ingame UI?**
    - Check the dedicated [wiki page](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal "wiki page").
-- ### **TCC is still not working. What do?**
-   - Make sure that you meet the [requirements](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki#install-instructions-for-dummies "requirements") and that you followed the [instructions](https://foglio1024.github.io/Tera-custom-cooldowns/ "instructions") correctly.
-- ### **I press X button but it does nothing.**
-   - Most of interactive features in TCC require proxy (and some of these require modded S1UI_Chat2.gpk too). Here's a list of these features:
+- ### **I press some button but it does nothing.**
+   - Most of interactive features in TCC require TERA Toolbox and some dependencies (installed automatically by Toolbox). Here's a list of these features:
       - Leave party
       - Loot settings
       - Disband party
@@ -70,11 +64,10 @@ Standalone Installation guide: https://foglio1024.github.io/Tera-custom-cooldown
       - Reset instance
       - Block/Unblock user 
       - Show player menu 
-      - anything else related to chat.
+      - anything else related to chat
 
-   So make sure that your proxy is running, that tcc-stub is installed correctly and that TCC is connected to it.
 ## Basic usage
-Just open the application before starting tera (just like DPS meter).
+TCC will be started automatically by TERA Toolbox when launching TERA.
 **Note:** UI will not be showed if Tera is in Fullscreen mode, so run Tera in ***Windowed*** or ***Windowed Fullscreen*** modes to be able to see it.
 
 TCC runs minimized in system tray. Right click icon to close the app; double click to show settings window.
