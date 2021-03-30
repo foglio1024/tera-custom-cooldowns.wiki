@@ -57,7 +57,7 @@ Tabs will show a counter for mentions next their name. Hovering this number will
 
 
 ### Custom player tooltip
-![tooltip](http://i.imgur.com/ZTZzDxF.png)
+![tooltip](https://i.imgur.com/HGmxcY9.png)
 
 A custom tooltip with interaction options will be displayed when clicking a player's name in chat. This tooltip will be also displayed when right-clicking entries in ingame LFG window or players in your friend list. The tooltip will display target's info and some buttons for interaction (party invite, guild invite, inspect, whisper, (un)block, (un)friend).
 
