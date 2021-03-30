@@ -125,7 +125,7 @@ Displays party/raid members and group-related options.
 - Displays group size, alive/ready members counters
 
 ## Chat window
-![Imgur](https://i.imgur.com/hTXgZpM.png)
+![Imgur](https://i.imgur.com/BB1ft70.png)
 
 Fully configurable chat rework, showing extra info with better design.
 #### Main differences with ingame UI
