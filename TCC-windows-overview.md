@@ -52,7 +52,7 @@ Sets window's opacity when in dim mode. If 0, the window will not be clickable w
 ***
 
 ## Cooldowns bar
-![Imgur](https://i.imgur.com/eeqpghs.png)
+![Imgur](https://i.imgur.com/OPyiKzr.png)
 
 TCC's cooldown bar is very similar to TERA one, but it's fully configurable, with some extra features.
 #### Main differences with ingame UI
@@ -63,7 +63,7 @@ TCC's cooldown bar is very similar to TERA one, but it's fully configurable, wit
 *More info on [cooldowns window wiki page](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/1.1-Cooldowns-window).*
 
 ## Boss window
-![Imgur](https://i.imgur.com/2NVpJyY.png)
+![Imgur](https://i.imgur.com/Cjv2O3L.png)
 
 It shows bosses and adds stats.
 #### Main differences with ingame UI
@@ -75,33 +75,37 @@ It shows bosses and adds stats.
 TCC's bar shows also current/max HP amount for current boss.
 
 ## Character window
-![Imgur](https://i.imgur.com/7dZPZWq.png)
+![Imgur](https://i.imgur.com/uqWccyO.png)
 
 This window is very similar to ingame one. It shows player's class icon, laurel, name, level, item level, HP/MP/RE bars and combat status. 
 #### Main differences with ingame UI
 - Shows both numeric and percentage HP at the same time.
 
 ## Buffs window
-![Imgur](https://i.imgur.com/kda0lar.png)
+![Imgur](https://imgur.com/E5AByfN.png)
 
 Similar to TERA buff bar but with different design and buff placement. It consists of 3 rows: infinite buffs, normal buffs, debuffs.
 #### Main differences with ingame UI
 - Cleaner placement of buffs in 3 rows
+- Space between buffs can be reduced until they overlap; this is meant to save space
+- Some buffs can be marked as "special" (yellow border) and will be grouped separatedly and always be displayed at the beginning
+- Buffs can be set to be displayed only when hovering this window
+- When "Show all" is disabled in settings, this window will only show selected buffs based on current character class
 
 ## Class window
-![Imgur](https://i.imgur.com/ubdm6cx.png)
+![Imgur](https://i.imgur.com/6Z93waw.png)
 
 This window doesen't have an ingame counterpart. It shows info related to the class you're currently logged in.
 
 ## Flight gauge
-![Imgur](https://i.imgur.com/dfeQYSO.png)
+![Imgur](https://i.imgur.com/gPEWSOU.png)
 
 Shows flight energy with clean design.
 #### Main differences with ingame UI
-- Appears only when flight energy is below maximum
+- Can be rotated and moved around the screen.
 
-## LFG window - `proxy` `gpk`
-![Imgur](https://i.imgur.com/f0k0CMd.png)
+## LFG window
+![Imgur](https://i.imgur.com/babG0m4.png)
 
 Shows the list of current LFG listings.
 #### Main differences with ingame UI
@@ -110,8 +114,8 @@ Shows the list of current LFG listings.
 - Trade LFGs are showed using default trade chat color
 - Shows applicants list (`Shift+Y` window ingame) merged into player's LFG with buttons to Accept/Inspect/Decline
 
-## Group window - `proxy for some features`
-![Imgur](https://i.imgur.com/Hu9xCdP.png)
+## Group window
+![Imgur](https://i.imgur.com/LBwjwuH.png)
 
 Displays party/raid members and group-related options.
 #### Main differences with ingame UI
@@ -120,7 +124,7 @@ Displays party/raid members and group-related options.
 - Members are ordered in 3 different columns depending on their role
 - Displays group size, alive/ready members counters
 
-## Chat window - `proxy` `gpk`
+## Chat window
 ![Imgur](https://i.imgur.com/hTXgZpM.png)
 
 Fully configurable chat rework, showing extra info with better design.
@@ -138,8 +142,8 @@ Fully configurable chat rework, showing extra info with better design.
 - Linked locations show the actual name of the location
 - Twitch channel showing messages from your Twitch chat
 
-## Player menu - `proxy`
-![Imgur](https://i.imgur.com/vqCAiKJ.png)
+## Player menu
+![Imgur](https://i.imgur.com/HGmxcY9.png)
 
 Restyle of player right-click menu. It shows when clicking names of players in chat (ingame and TCC), LFG window (ingame and TCC), friend list.
 #### Main differences with ingame UI
@@ -147,17 +151,17 @@ Restyle of player right-click menu. It shows when clicking names of players in c
 - Whisper button
 - Moongourd info button
 
-## Info window
-![Imgur](https://i.imgur.com/c1dZHjZ.png)
+## Dashboard
+![Imgur](https://i.imgur.com/bMsMBhJ.png)
 
-This window displays various info about your characters, like dungeon runs, credits, tokens, gear level and exp.
+This window displays various info about your characters, like credits, vanguard and guardian quests info, some tokens. Clicking on a character name can show more details about it.
 
 ## Floating button
-![Imgur](https://i.imgur.com/xMD8Nxk.png)
+![Imgur](https://i.imgur.com/kMpDUCw.png)
 
-A small black bar hidden in the left border of the screen. Can be expanded by passing mouse over it, to show LFG button, Info window button, Settings button.
+A small black bar hidden in the left border of the screen. Can be expanded by passing mouse over it, to show LFG button, Dashboard button, Settings button, current character's Adventure Coins and Production Points.
 
 ## Tray icon
-![Imgur](https://i.imgur.com/0NwvqrS.png)
+![Imgur](https://i.imgur.com/dv3NqsP.png)
 
 TCC is not visible in application bar or in alt-tab windows. It is directly minimized to tray after the splash screen is closed. Right-click the tray icon to show the Close button or double click it to open settings.
