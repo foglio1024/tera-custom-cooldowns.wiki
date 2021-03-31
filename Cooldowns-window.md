@@ -6,7 +6,11 @@ Cooldowns window was the first one to be created in TCC. It features two modes a
 - Show items cooldown (toggle)
 
 ## Normal mode
-![Imgur](https://i.imgur.com/F0rFGHx.png)
+<p  align="center">
+   <img src="https://i.imgur.com/F0rFGHx.png">
+   <br>
+   <i>Normal mode layout</i>
+</p>
 
 In normal mode, this bar will work like ingame one (`Display cooldown notices` option), but it should be less buggy, without empty spaces between skills or swapped icons. It is composed by:
 - **main row** : this is the main row that will show short skill cooldowns
@@ -17,12 +21,20 @@ Skills will appear from left to right and only during their cooldown, so the win
 
 Unwanted skills can be hidden by hovering an icon and pressing the Hide button:
 
-![Imgur](https://i.imgur.com/SyN9DbL.png)
+<p  align="center">
+   <img src="https://i.imgur.com/SyN9DbL.png">
+   <br>
+   <i>Hide button for unwanted skills</i>
+</p>
 
 ***
 
 ## Fixed mode
-![Imgur](https://i.imgur.com/thVto1E.png)
+<p  align="center">
+   <img src="https://i.imgur.com/thVto1E.png">
+   <br>
+   <i>Fixed mode layout</i>
+</p>
 
 Fixed mode bar will show skills regardless of them being on cooldown. Which skills to show is decided by the users via Skill config window. Fixed skills becoming available after their cooldown expires (or after they're reset) will flash in white, while skills being reset when already available (by glyphs or other skills - eg. Blade Draw) will show a white circle expanding from the center of the icon.
 
@@ -35,11 +47,18 @@ This layout is composed as follows:
 
 Skills already on the bar can be reordered by dragging them or removed by using the Remove button which appears if you hover one of them.
 
-![Imgur](https://i.imgur.com/xeps5n1.png)
-
+<p  align="center">
+   <img src="https://i.imgur.com/xeps5n1.png">
+   <br>
+   <i>Remove skill button</i>
+</p>
 
 ### Skills config window
-![Imgur](https://i.imgur.com/dd7aQLH.png)
+<p  align="center">
+   <img src="https://i.imgur.com/dd7aQLH.png">
+   <br>
+   <i>Skills config window</i>
+</p>
 
 This window (opened by using the button above main bar or `Ctrl+K` shortcut) shows four lists of skills, items and abnormalities (buffs/debuffs):
 - **Skills** list shows all the skills available for the current class (except the ones without cooldown)
