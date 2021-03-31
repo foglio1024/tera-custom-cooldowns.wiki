@@ -33,6 +33,7 @@
      * [Dungeons info](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#dungeons-info)
      * [Remote guild BAMs update](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#remote-guild-bams-update)
      * [Guild BAM notification on Discord](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window#guild-bam-notifications-on-discord)
+   * [Dashboard][dashboard]
  * **[Ingame UI removal][ui-removal]**
  * **[Settings](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Settings)**
 ***
@@ -55,6 +56,7 @@
 [group-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Group-window
 [chat-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Chat-window
 [info-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Info-window
+[dashboard]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Dashboard
 [ui-removal]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Ingame-UI-removal
 [d-fixed-cd-bar-config]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/DEPRECATED---Fixed-cooldowns-bar-configuration
 [d-group-abnormal-config]:https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/DEPRECATED---Group-abnormalities-config
