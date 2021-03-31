@@ -1,3 +1,5 @@
+## NOTE: most of the info in this page is deprecated: check [Dashboard](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Dashboard) page for updated information.
+
 ![window](http://i.imgur.com/7nsdqbG.png)
 The info window contains 3 sections: timeline, vanguard info, dungeons info. It can be accessed by the floating button on the left of the screen.
 
