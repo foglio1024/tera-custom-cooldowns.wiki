@@ -11,7 +11,7 @@
      * [Normal mode](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Cooldowns-window#normal-mode)
      * [Fixed mode](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Cooldowns-window#fixed-mode)
        * [Skills config window](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Cooldowns-window#skills-config-window)
-   * [Boss window][boss-win]
+   * [NPC window][npc-win]
    * [Character window][char-win]
    * [Buffs window][buffs-win]
    * [Class window][class-win]
@@ -46,7 +46,7 @@
 [home]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki
 [overview]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/TCC-windows-overview
 [cd-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Cooldowns-window
-[boss-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Boss-window
+[npc-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/NPC-window
 [char-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Character-window
 [buffs-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Buffs-window
 [class-win]: https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/Class-window
