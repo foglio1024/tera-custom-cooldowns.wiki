@@ -38,7 +38,7 @@ Sets the window's click through behaviour. When a window is in click through sta
 - **Always**: the window will never be clickable
 - **WhenDim**: the window will only be clickable when in [dim status](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/2.-TCC-windows-overview/#dim-status) (if visible and [Dim opacity](https://github.com/Foglio1024/Tera-custom-cooldowns/wiki/2.-TCC-windows-overview/#dim-opacity-0-1) is not 0)
 - **WhenUndim**: the window will only be clickable when not in dim status (if visible)
-- **GameDriven [requires proxy and modded S1UI_Chat2.gpk]**: the window will have its click through state set by ingame UI state. The window will be set as click through when mouse is used to move ingame camera; the window will be set as clickable when TERA UI is switched to mouse mode (`Alt` key by default)
+- **GameDriven**: the window will have its click through state set by ingame UI state. The window will be set as click through when mouse is used to move ingame camera; the window will be set as clickable when TERA UI is switched to mouse mode (`Alt` key by default)
 
 #### Scale (0-3)
 Scales a window up or down (min 0x, max 3x).
