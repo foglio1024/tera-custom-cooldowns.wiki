@@ -1,7 +1,9 @@
 NPC window's design is similar to ingame one, but it features few extra functionalities.
 
-<p align="left">
+<p align="center">
   <img src="https://i.imgur.com/RFt5fW7.png">
+  <br>
+  <i>NPC window displaying one boss</i>
 </p>
 
 ### Window settings
@@ -25,11 +27,14 @@ NPC window's design is similar to ingame one, but it features few extra function
 </p>
 
 ### Enrage history
-<p align="left">
+Enrage periods are registered and kept visible in boss bar as dark red portions of HP.
+
+<p align="center">
   <img src="https://i.imgur.com/Cjv2O3L.png">
+  <br>
+  <i>Enrage history</i>
 </p>
 
-Enrage periods are registered and kept visible in boss bar as dark red portions of HP.
 
 ### Aggro target
 The orange arrow on the right of the boss name points to the name (and class) of current aggro holder.
